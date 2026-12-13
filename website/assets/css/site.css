@@ -131,6 +131,8 @@ figcaption{margin-top:12px;font-style:italic;font-size:16px;line-height:1.45;col
 .coll .lists .lbl+p{margin-top:12px}
 .coll .lists p+.lbl{margin-top:22px}
 .arch-links{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:2px;font-size:17px;line-height:1.5}
+.arch-links li{padding:4px 0}
+.arch-links li:has(a){padding:0}
 .arch-links a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:4px;display:inline-block;padding:4px 0}
 .arch-links a:hover{color:var(--bronze);text-decoration-color:var(--brass)}
 .arch-links a::after{content:" ↗";font-size:.8em;color:var(--bronze)}
