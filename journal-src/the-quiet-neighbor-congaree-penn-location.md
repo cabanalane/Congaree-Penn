@@ -5,10 +5,10 @@ category: Agrarian Revival
 author: John A. Hillman
 author_role: Developer & Broker, The Eleven at Congaree & Penn
 date: 2026-12-16
-seo_title: Where Is Congaree & Penn? The Eleven, Jacksonville FL
-meta_description: Congaree & Penn is a 330-acre Jacksonville farm and agrihood beside Cary State Forest, 23 minutes from downtown, where Agrarian Revival is on full display.
-keywords: where is Congaree & Penn, Congaree and Penn location, The Eleven Jacksonville, Agrarian Revival, agrihood, Jacksonville agrihood, Florida agrihood, Cary State Forest, Thomas Creek, Old Kings Road, North Jacksonville farm homesites
-about: Congaree & Penn; The Eleven at Congaree & Penn; Agrarian Revival; Agrihood; Cary State Forest
+seo_title: Where Is Congaree & Penn? A Jacksonville Agrihood
+meta_description: Congaree & Penn is a 330-acre Jacksonville agrihood: a decades-old tree farm and mayhaw orchard with olive and fig orchards, farm dining and a forest next door.
+keywords: where is Congaree & Penn, Congaree and Penn location, The Eleven Jacksonville, Agrarian Revival, agrihood, agrihoods, Jacksonville agrihood, Florida agrihood, farm community, farm communities Florida, mayhaw orchard, olive orchard, fig orchard, tree farm, farm dining Jacksonville, Cary State Forest, Thomas Creek, Old Kings Road, North Jacksonville farm homesites
+about: Congaree & Penn; The Eleven at Congaree & Penn; Agrarian Revival; Agrihood; Farm community; Mayhaw orchard; Cary State Forest
 geo: 30.4483, -81.7867
 place_name: Congaree & Penn
 hero: the-eleven-lakes-drone-cary-state-forest
@@ -22,7 +22,11 @@ faq:
   - q: What is The Eleven?
     a: The Eleven at Congaree & Penn is eleven ten-acre homesites, called Claims, set inside the farm. Owners build Agrarian Revival homes on their own land, with the farm and the forest around them.
   - q: Is The Eleven an agrihood?
-    a: Yes, in the truest sense of the word. An agrihood is a community built around a working farm, and The Eleven is set inside one: eleven Claims on a 330-acre farm with lakes, pasture, gardens and a state forest next door.
+    a: Yes. An agrihood is a community built around a working farm, and The Eleven shares that idea in the truest sense. Congaree & Penn has been a working tree farm and specialty mayhaw orchard for decades, with olive and fig orchards and multiple dining venues on 330 acres beside Cary State Forest.
+  - q: What grows at Congaree & Penn?
+    a: Congaree & Penn has been a working tree farm and specialty mayhaw orchard for decades. Its 330 acres also hold specialty orchards of olive and fig trees, grown to create value-added products for the local marketplace.
+  - q: Does Congaree & Penn have restaurants?
+    a: Yes. The culinary side of Congaree & Penn sets it apart from other farm communities, with multiple dining venues on the farm, including the Grapevine, an open timber pavilion among the muscadine vines, long tables in the Quonset hut, and oyster roasts beside the pond.
   - q: What is next to The Eleven?
     a: Cary State Forest, a Florida state forest established in 1937. Its Thomas Creek tract, about 7,540 acres of conserved land, wraps the farm's northern and western edges, so those borders face forest rather than future development.
   - q: How far is The Eleven from the beach and the rest of Jacksonville?
@@ -68,11 +72,25 @@ Around them sit the farm's 330 acres: lakes, pasture, live oaks, the barns and g
 
 Beyond that, the forest. Seven and a half thousand acres of it, on two sides. Few homes anywhere in Florida stand inside that many layers of open land, and fewer still sit within half an hour of a major city.
 
-## An agrihood, in the truest sense
+## For those looking for agrihoods and farm communities
 
-The word agrihood gets used for many things now, often for a neighborhood with a community garden at the entrance. The Eleven is the older idea: a handful of homes set inside a working farm, where the farm comes first and the homes take their cues from it.
+If you have been searching for an agrihood or a farm community, you will recognize much of what is here. The Eleven shares the best of that idea: homes set inside a working farm, where the farm comes first and the homes take their cues from it. What sets Congaree & Penn apart is how much of a farm it already is.
 
-Eleven Claims, ten acres each, on a 330-acre farm with a state forest next door. It is a Jacksonville agrihood that happens to be one of the quietest places in North Florida.
+### A working farm for decades
+
+Congaree & Penn has been a working tree farm and specialty mayhaw orchard for decades. The mayhaw, a native Southern fruit prized for its jelly, is the kind of crop you only find where someone has been tending the land a long time. This is not a garden added to sell homesites. The farm was here first.
+
+### Orchards with a purpose
+
+Across the 330 acres there is room to enjoy other specialty orchards too: olive trees and fig trees, grown to create value-added products for the local marketplace. Owners at The Eleven live among orchards that are meant to produce, not just to be looked at.
+
+### A table worth driving for
+
+The restaurant and culinary side of Congaree & Penn is what truly sets it apart. The farm has multiple dining venues: the Grapevine, an open timber pavilion among the muscadine vines; long tables under string lights in the Quonset hut; and oyster roasts beside the pond at golden hour. Most agrihoods have a garden. Few have a kitchen like this.
+
+!fig quonset-hut-dining-congaree-penn|1600|1066|Guests dining at long tables under string lights in the open Quonset hut at Congaree & Penn, Jacksonville, at dusk|Dinner in the Quonset hut at Congaree & Penn
+
+Eleven Claims, ten acres each, on a 330-acre working farm with orchards, dining and a state forest next door. For anyone searching for a Florida agrihood or farm community within reach of a major city, it is worth the drive up Old Kings Road.
 
 ## Where Agrarian Revival is on full display
 
