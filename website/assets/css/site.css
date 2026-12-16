@@ -542,8 +542,13 @@ section[id],header[id]{scroll-margin-top:16px}
 .eleven-form input:focus,.eleven-form select:focus,.eleven-form textarea:focus{outline:2px solid var(--brass);outline-offset:1px}
 .eleven-form .f-row{display:flex;flex-wrap:wrap;gap:0 18px}.eleven-form .f-row>.fld{flex:1 1 220px}
 .eleven-form .done,.eleven-form .note{font-size:15px;margin:14px 0 0}
-.eleven-form .done{display:none}.eleven-form.sent .done{display:block}
-.eleven-form.failed .done{color:var(--barn)}
+.eleven-form .done{display:none}
+.eleven-form.sent .done{display:flex;gap:14px;align-items:flex-start;margin-top:18px;padding:16px 18px;background:#e7eddc;border-left:4px solid var(--pine);color:var(--ink);font-size:17px;line-height:1.45;animation:done-in .35s ease-out;flex:1 1 100%}
+.eleven-form.sent .done::before{content:"\2713";flex:0 0 28px;height:28px;border-radius:50%;background:var(--pine);color:var(--ivory);display:grid;place-items:center;font-family:var(--label);font-size:15px;line-height:28px;text-align:center}
+.eleven-form.failed .done{background:#f6e3df;border-left-color:var(--barn)}
+.eleven-form.failed .done::before{content:"!";background:var(--barn)}
+@keyframes done-in{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.eleven-form.sent .done{animation:none}}
 .eleven-form button[disabled]{opacity:.7;cursor:default}
 .eleven-form [aria-invalid=true]{border-color:var(--barn)!important}
 .signup-in{display:flex;flex-wrap:wrap;gap:24px 64px;align-items:flex-end}

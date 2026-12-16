@@ -11,9 +11,11 @@
     if (ok){ btn.disabled = true; btn.innerHTML = 'Sent <span aria-hidden="true">&#10003;</span>'; done.innerHTML = done.dataset.ok; }
     else {
       btn.disabled = false; btn.textContent = 'Try again';
-      done.textContent = 'Your message didn’t go through. ';
+      done.textContent = '';
+      var sp = document.createElement('span'); sp.textContent = 'Your message didn’t go through. ';
       var a = document.createElement('a'); a.href = mail; a.textContent = 'Email John directly';
-      done.appendChild(a); done.appendChild(document.createTextNode(', or call or text 843.475.6686.'));
+      sp.appendChild(a); sp.appendChild(document.createTextNode(', or call or text 843.475.6686.'));
+      done.appendChild(sp);
     }
     try { done.scrollIntoView({block:'nearest', behavior:'smooth'}); } catch(e){}
   }
