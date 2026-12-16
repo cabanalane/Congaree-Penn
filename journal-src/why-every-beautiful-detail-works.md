@@ -2,8 +2,8 @@
 title: Why Every Beautiful Detail Works: The Architectural Logic of Agrarian Revival
 slug: why-every-beautiful-detail-works
 category: Agrarian Revival
-author: Scott Meyer
-author_role: Founder, Congaree & Penn
+author: John A. Hillman
+author_role: Developer & Broker, The Eleven at Congaree & Penn
 date: 2026-06-14
 seo_title: Agrarian Revival: North Florida Farmhouse Architecture | The Eleven
 meta_description: Raised floors, deep porches, steep metal roofs: how North Florida's farm vernacular became Agrarian Revival, the climate-smart architecture of The Eleven.
