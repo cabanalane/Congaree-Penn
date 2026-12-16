@@ -1,4 +1,4 @@
-// "On the map": tabs scroll the map strip; swiping the strip updates the tabs.
+// "Farm Location": tabs scroll the map strip; swiping the strip updates the tabs.
 (function () {
   var strip = document.getElementById('loc-strip');
   if (!strip) return;
