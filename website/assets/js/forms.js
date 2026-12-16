@@ -4,6 +4,8 @@
 (function(){
   var GHL = 'https://services.leadconnectorhq.com/hooks/K81CPxVZPuSjjTsPnmcO/webhook-trigger/44465675-bbc4-44b1-bc95-dacfa4d63d57'; // Congaree and Penn sub-account: The Eleven Website Leads workflow
   var EMAIL = 'john@cabanalane.com';
+  // Text alert to John's cell: relay workflow in the Crane Island sub-account (uses its phone number; saves no contacts)
+  var TEXT_RELAY = 'https://services.leadconnectorhq.com/hooks/f1Lpo6jS4WzRAIKu3vt3/webhook-trigger/9e38728c-be40-4264-bb62-5eddcd670173';
   function finish(f, btn, ok, mail){
     var done = f.querySelector('.done');
     if (done && done.dataset.ok === undefined) done.dataset.ok = done.innerHTML;
@@ -41,6 +43,7 @@
       if (typeof gtag === 'function') gtag('event', 'generate_lead', {form_type: data.form});
       if (!GHL){ finish(f, btn, false, mail); return; }
       btn.disabled = true; btn.textContent = 'Sending…';
+      try { fetch(TEXT_RELAY, {method:'POST', mode:'no-cors', keepalive:true, body:new URLSearchParams(data)}).catch(function(){}); } catch(e){}
       fetch(GHL, {method:'POST', mode:'no-cors', body:new URLSearchParams(data)})
         .then(function(){ finish(f, btn, true, mail); })
         .catch(function(){ finish(f, btn, false, mail); });
