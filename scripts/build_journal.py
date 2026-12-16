@@ -47,6 +47,18 @@ def parse(path):
     return meta
 
 
+def inline(text):
+    """Escape text, then turn [label](https://...) into links (external links open in a new tab)."""
+    parts, last = [], 0
+    for m in re.finditer(r"\[([^\]]+)\]\((https?://[^)\s]+|/[^)\s]*)\)", text):
+        parts.append(E(text[last:m.start()]))
+        ext = m.group(2).startswith("http") and "elevenjacksonville.com" not in m.group(2)
+        parts.append(f'<a href="{E(m.group(2))}"' + (' target="_blank" rel="noopener"' if ext else '') + f'>{E(m.group(1))}</a>')
+        last = m.end()
+    parts.append(E(text[last:]))
+    return "".join(parts)
+
+
 def md(body):
     out, items = [], []
     def flush():
@@ -70,7 +82,7 @@ def md(body):
         elif block.startswith("> "):
             out.append(f"<blockquote class=\"pull\"><p>{E(block[2:])}</p></blockquote>")
         else:
-            out.append(f"<p>{E(block)}</p>")
+            out.append(f"<p>{inline(block)}</p>")
     flush()
     return "\n".join(out)
 

@@ -26,7 +26,7 @@ faq:
   - q: What grows at Congaree & Penn?
     a: Congaree & Penn has been a working tree farm and specialty mayhaw orchard for decades. Its 330 acres also hold specialty orchards of olive and fig trees, grown to create value-added products for the local marketplace.
   - q: Does Congaree & Penn have restaurants?
-    a: Yes. The culinary side of Congaree & Penn sets it apart from other farm communities, with multiple dining venues on the farm, including The Grapevine, an intimate six-course tasting menu served among the grapevines under a pergola, with optional wine pairings, and The Roost.
+    a: Yes. The culinary side of Congaree & Penn sets it apart from other farm communities, with multiple dining venues on the farm, including The Grapevine, an intimate six-course tasting menu served among the grapevines under a pergola, with optional wine pairings, and The Roost, a casual open-air restaurant with a seasonal all-day menu made with ingredients from the farm, its farm partners and artisan purveyors.
   - q: What is next to The Eleven?
     a: Cary State Forest, a Florida state forest established in 1937. Its Thomas Creek tract, about 7,540 acres of conserved land, wraps the farm's northern and western edges, so those borders face forest rather than future development.
   - q: How far is The Eleven from the beach and the rest of Jacksonville?
@@ -88,7 +88,11 @@ Across the 330 acres there is room to enjoy other specialty orchards too: olive 
 
 The restaurant and culinary side of Congaree & Penn is what truly sets it apart. The farm has multiple dining venues, among them The Grapevine and The Roost.
 
-At The Grapevine, Congaree & Penn's culinary team serves an intimate six-course tasting menu among the grapevines, under the cover of a pergola, with optional wine pairings. There are only 16 seats, and reservations are for groups of up to eight. On cooler evenings there are oyster roasts beside the pond at golden hour. Most agrihoods have a garden. Few have a kitchen like this.
+At The Grapevine, Congaree & Penn's culinary team serves an intimate six-course tasting menu among the grapevines, under the cover of a pergola, with optional wine pairings. There are only 16 seats, and reservations are for groups of up to eight.
+
+The Roost is the farm's casual open-air restaurant, guided by the same farm-to-table roots. Its seasonal all-day menu is prepared with ingredients sourced from Congaree & Penn's own farm, its farm partners and artisan purveyors. And yes, there is a hamburger. You can see the menus and make reservations at [congareeandpenn.com/reservations](https://congareeandpenn.com/reservations).
+
+On cooler evenings there are oyster roasts beside the pond at golden hour. Most agrihoods have a garden. Few have a kitchen like this.
 
 !fig quonset-hut-dining-congaree-penn|1600|1066|Guests dining at long tables under string lights at Congaree & Penn, Jacksonville, at dusk|Dinner at Congaree & Penn
 
