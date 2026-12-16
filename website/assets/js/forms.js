@@ -2,7 +2,7 @@
    Sent form-encoded (no CORS preflight; the reply is opaque by design). Spam guard: a hidden
    trap field and a minimum fill time. If sending fails, the note offers an email to John. */
 (function(){
-  var GHL = ''; // Go High Level inbound webhook URL for The Eleven
+  var GHL = 'https://services.leadconnectorhq.com/hooks/K81CPxVZPuSjjTsPnmcO/webhook-trigger/44465675-bbc4-44b1-bc95-dacfa4d63d57'; // Congaree and Penn sub-account: The Eleven Website Leads workflow
   var EMAIL = 'john@cabanalane.com';
   function finish(f, btn, ok, mail){
     var done = f.querySelector('.done');
