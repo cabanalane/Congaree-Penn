@@ -496,3 +496,18 @@ figcaption{margin-top:12px;font-style:italic;font-size:16px;line-height:1.45;col
 .loc-note{font-size:15px;font-style:italic;color:var(--quiet);margin:16px 0 22px}
 @media (max-width:900px){.loc{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.loc-strip{scroll-behavior:auto}}
+.loc-bar{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:8px 16px;margin-bottom:16px}
+.loc-bar .loc-tabs{margin-bottom:0}
+.loc-tab{position:relative;overflow:hidden}
+.loc-tab::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--gold)}
+.loc.is-touring .loc-tab[aria-selected="true"]::after{animation:loc-fill var(--loc-step,6s) linear forwards}
+@keyframes loc-fill{to{width:100%}}
+.loc-play{min-height:44px;padding:10px 4px;background:none;border:0;font-family:var(--label);font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--quiet);cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.loc-play[hidden]{display:none}
+.loc-frame{position:relative}
+.loc-pulse{position:absolute;width:18px;height:18px;margin:-9px 0 0 -9px;border-radius:50%;pointer-events:none;z-index:1}
+.loc-pulse::before,.loc-pulse::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--brass)}
+.loc-pulse::after{animation:loc-pulse 2.4s ease-out infinite}
+.loc-pulse::before{animation:loc-pulse 2.4s ease-out 1.2s infinite}
+@keyframes loc-pulse{0%{transform:scale(1);opacity:.9}100%{transform:scale(4.2);opacity:0}}
+@media (prefers-reduced-motion:reduce){.loc-pulse::before{display:none}.loc-pulse::after{animation:none;transform:scale(2.2);opacity:.8}.loc.is-touring .loc-tab::after{animation:none}}
