@@ -7,8 +7,10 @@
   var box = strip.closest('.loc');
   var tabs = Array.prototype.slice.call(document.querySelectorAll('.loc-tab'));
   var play = document.getElementById('loc-play');
+  var count = document.getElementById('loc-count');
+  var prev = document.getElementById('loc-prev'), next = document.getElementById('loc-next');
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var STEP = 6000, cur = 0, timer = null, visible = false, stopped = false, auto = false;
+  var STEP = 3000, cur = 0, timer = null, visible = false, stopped = false, auto = false;
   box.style.setProperty('--loc-step', STEP / 1000 + 's');
   function select(i, focus) {
     cur = i;
@@ -18,6 +20,7 @@
       t.tabIndex = on ? 0 : -1;
       if (on && focus) t.focus();
     });
+    if (count) count.textContent = 'Map ' + (i + 1) + ' of ' + tabs.length;
   }
   function go(i, focus) {
     select(i, focus);
@@ -47,6 +50,8 @@
       }
     });
   });
+  if (next) next.addEventListener('click', function () { stop(); go((cur + 1) % tabs.length, false); });
+  if (prev) prev.addEventListener('click', function () { stop(); go((cur + tabs.length - 1) % tabs.length, false); });
   if (play) play.addEventListener('click', function () {
     if (stopped) {
       stopped = false; play.textContent = 'Pause'; play.setAttribute('aria-pressed', 'false'); play.setAttribute('aria-label', 'Pause the map tour');

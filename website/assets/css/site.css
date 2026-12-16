@@ -511,3 +511,14 @@ figcaption{margin-top:12px;font-style:italic;font-size:16px;line-height:1.45;col
 .loc-pulse::before{animation:loc-pulse 2.4s ease-out 1.2s infinite}
 @keyframes loc-pulse{0%{transform:scale(1);opacity:.9}100%{transform:scale(4.2);opacity:0}}
 @media (prefers-reduced-motion:reduce){.loc-pulse::before{display:none}.loc-pulse::after{animation:none;transform:scale(2.2);opacity:.8}.loc.is-touring .loc-tab::after{animation:none}}
+.loc-viewer{position:relative}
+.loc-arrow{position:absolute;top:calc(50% - 50px);z-index:2;display:flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:50%;background:color-mix(in srgb,var(--paper) 94%,transparent);border:1px solid var(--rule);box-shadow:0 2px 10px rgba(0,0,0,.12);cursor:pointer}
+.loc-arrow svg{width:22px;height:22px;fill:none;stroke:var(--pine);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.loc-prev{left:14px}.loc-next{right:14px}
+.loc-arrow:hover{background:var(--pine)}.loc-arrow:hover svg{stroke:var(--ivory)}
+.loc-arrow:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+.loc-next{animation:loc-nudge 3s ease-in-out infinite}
+@keyframes loc-nudge{0%,70%,100%{transform:translateX(0)}80%{transform:translateX(5px)}90%{transform:translateX(0)}}
+.loc-count{position:absolute;top:14px;left:14px;z-index:2;padding:7px 14px;background:color-mix(in srgb,var(--paper) 94%,transparent);border:1px solid var(--rule);border-radius:999px;font-family:var(--label);font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--pine)}
+@media (prefers-reduced-motion:reduce){.loc-next{animation:none}}
+@media (max-width:600px){.loc-arrow{width:40px;height:40px;top:auto;bottom:62px}.loc-prev{left:10px}.loc-next{right:10px}.loc-count{top:10px;left:10px;font-size:10px;padding:5px 11px}}
