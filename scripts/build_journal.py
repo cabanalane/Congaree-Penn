@@ -94,8 +94,9 @@ def head(title, desc, canonical, up, og_img, extra=""):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&amp;family=EB+Garamond:ital,wght@0,400;0,500;1,400&amp;family=Jost:wght@500&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{up}assets/css/site.css?v=20261213c">
-{extra}</head>
+<link rel="stylesheet" href="{up}assets/css/site.css?v=20261216e">
+{extra}<script src="https://link.msgsndr.com/js/external-tracking.js" data-tracking-id="tk_e88b2b9f334947c89f91d43d83b4c02f" defer></script>
+</head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav">
