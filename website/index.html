@@ -99,6 +99,12 @@
         "postalCode": "32219",
         "addressCountry": "US"
       },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 30.4483,
+        "longitude": -81.7867
+      },
+      "hasMap": "https://elevenjacksonville.com/#location",
       "containedInPlace": {
         "@id": "https://www.congareeandpenn.com/#organization"
       },
@@ -181,7 +187,7 @@
           "name": "Where is The Eleven in Jacksonville?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The Eleven is at Congaree & Penn, 11830 Old Kings Road, Jacksonville, Florida 32219, on the western edge of the farm with Cary State Forest along its northern border."
+            "text": "The Eleven is at Congaree & Penn, 11830 Old Kings Road, Jacksonville, Florida 32219, on the north side of the city. Cary State Forest wraps the farm's northern and western edges, and by car it is about 18 minutes to Jacksonville International Airport and 23 minutes to downtown."
           }
         },
         {
@@ -250,6 +256,7 @@
     </a>
     <nav aria-label="Main">
       <ul>
+        <li><a href="#location">On the Map</a></li>
         <li><a href="#land">The Land</a></li>
         <li><a href="#life">The Life</a></li>
         <li><a href="#architecture">Architecture</a></li>
@@ -315,6 +322,45 @@
       <blockquote>“We've spent years getting to know this land: its seasons, its soil, the sound of the guineas at first light. The Eleven is our way of sharing it with a few families who want to live close to something real.”
         <cite class="lbl">Scott &amp; Lindsay Meyer · Founders</cite>
       </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ON THE MAP -->
+<section id="location" class="sec oat" aria-labelledby="loc-h">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <p class="ch">On the map</p>
+        <h2 id="loc-h" class="h2">So much <em>within reach.</em></h2>
+      </div>
+      <p class="lede">Congaree &amp; Penn is 330 acres on the north side of Jacksonville, where Florida begins. Cary State Forest wraps the farm's northern and western edges, yet downtown is 23 minutes away and the airport 18.</p>
+    </div>
+    <div class="loc">
+      <div class="loc-maps">
+        <div class="loc-tabs" role="tablist" aria-label="From the Southeast to the farm"><button type="button" role="tab" class="loc-tab" id="loc-tab-southeast" aria-controls="loc-southeast" aria-selected="true" tabindex="0" data-i="0"><span>I</span>The Southeast</button><button type="button" role="tab" class="loc-tab" id="loc-tab-jacksonville" aria-controls="loc-jacksonville" aria-selected="false" tabindex="-1" data-i="1"><span>II</span>Jacksonville</button><button type="button" role="tab" class="loc-tab" id="loc-tab-forest" aria-controls="loc-forest" aria-selected="false" tabindex="-1" data-i="2"><span>III</span>Farm &amp; forest</button><button type="button" role="tab" class="loc-tab" id="loc-tab-farm" aria-controls="loc-farm" aria-selected="false" tabindex="-1" data-i="3"><span>IV</span>The farm</button></div>
+        <div class="loc-strip" id="loc-strip">
+        <figure class="loc-map" id="loc-southeast" role="tabpanel" aria-labelledby="loc-tab-southeast">
+          <picture><source type="image/webp" srcset="assets/img/congaree-penn-location-southeast-map-800.webp 800w, assets/img/congaree-penn-location-southeast-map-1440.webp 1440w" sizes="(max-width: 900px) 92vw, 760px"><img src="assets/img/congaree-penn-location-southeast-map-1440.jpg" width="1440" height="1440" loading="lazy" decoding="async" alt="Map of the southeastern United States with Congaree &amp; Penn marked in Jacksonville, Florida, and rings at 250 and 500 miles; Savannah is about 120 miles away and Atlanta about 275, as the crow flies."></picture>
+          <figcaption class="cap-row"><span>Where Florida begins.</span></figcaption>
+        </figure><figure class="loc-map" id="loc-jacksonville" role="tabpanel" aria-labelledby="loc-tab-jacksonville">
+          <picture><source type="image/webp" srcset="assets/img/congaree-penn-jacksonville-drive-times-map-800.webp 800w, assets/img/congaree-penn-jacksonville-drive-times-map-1440.webp 1440w" sizes="(max-width: 900px) 92vw, 760px"><img src="assets/img/congaree-penn-jacksonville-drive-times-map-1440.jpg" width="1440" height="1440" loading="lazy" decoding="async" alt="Map of Jacksonville with Congaree &amp; Penn on the north side, eight favorite places numbered by drive time, and rings at 10, 20 and 30 miles."></picture>
+          <figcaption class="cap-row"><span>Close to the city.</span></figcaption>
+        </figure><figure class="loc-map" id="loc-forest" role="tabpanel" aria-labelledby="loc-tab-forest">
+          <picture><source type="image/webp" srcset="assets/img/congaree-penn-farm-cary-state-forest-map-800.webp 800w, assets/img/congaree-penn-farm-cary-state-forest-map-1440.webp 1440w" sizes="(max-width: 900px) 92vw, 760px"><img src="assets/img/congaree-penn-farm-cary-state-forest-map-1440.jpg" width="1440" height="1440" loading="lazy" decoding="async" alt="Map of the 330-acre Congaree &amp; Penn farm outlined in gold, with Cary State Forest along its northern and western boundaries and the Thomas Creek Conservation Area to the north."></picture>
+          <figcaption class="cap-row"><span>Where the farm meets the forest.</span></figcaption>
+        </figure><figure class="loc-map" id="loc-farm" role="tabpanel" aria-labelledby="loc-tab-farm">
+          <picture><source type="image/webp" srcset="assets/img/the-eleven-farm-map-within-cary-state-forest-800.webp 800w, assets/img/the-eleven-farm-map-within-cary-state-forest-1440.webp 1440w" sizes="(max-width: 900px) 92vw, 760px"><img src="assets/img/the-eleven-farm-map-within-cary-state-forest-1440.jpg" width="1440" height="1440" loading="lazy" decoding="async" alt="Illustrated farm map of Congaree &amp; Penn showing The Eleven on the western fields and The Hammock by the pond and creek, framed by Cary State Forest."></picture>
+          <figcaption class="cap-row"><span>A farm within the forest.</span></figcaption>
+        </figure>
+        </div>
+      </div>
+      <aside class="loc-times" aria-labelledby="loc-times-h">
+        <p class="lbl" id="loc-times-h">Drive times from the farm</p>
+        <ol><li><span class="loc-n">1</span><span class="loc-place">JAX International Airport</span><span class="loc-min">18 min</span></li><li><span class="loc-n">2</span><span class="loc-place">Downtown Jacksonville</span><span class="loc-min">23 min</span></li><li><span class="loc-n">3</span><span class="loc-place">Taverna, San Marco</span><span class="loc-min">24 min</span></li><li><span class="loc-n">4</span><span class="loc-place">Whole Foods, Riverside</span><span class="loc-min">25 min</span></li><li><span class="loc-n">5</span><span class="loc-place">St. Johns Town Center</span><span class="loc-min">34 min</span></li><li><span class="loc-n">6</span><span class="loc-place">Ponte Vedra Inn &amp; Club</span><span class="loc-min">45 min</span></li><li><span class="loc-n">7</span><span class="loc-place">Jacksonville Beach</span><span class="loc-min">48 min</span></li><li><span class="loc-n">8</span><span class="loc-place">Downtown Fernandina Beach</span><span class="loc-min">52 min</span></li></ol>
+        <p class="loc-note">Google Maps, weekday late morning, December 2026. Traffic varies.</p>
+        <a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&amp;destination=11830+Old+Kings+Rd,+Jacksonville,+FL+32219" rel="noopener">Directions to the farm</a>
+      </aside>
     </div>
   </div>
 </section>
@@ -657,7 +703,7 @@
       <details open><summary>What is The Eleven at Congaree &amp; Penn?</summary><p>The Eleven is a community of eleven ten-acre farmsteads, called Claims, set within Congaree &amp; Penn, a working farm on Old Kings Road in Jacksonville, Florida. Owners also have about 200 more acres of farm to wander, and Cary State Forest borders the community to the north.</p></details>
       <details><summary>What is it like living at Congaree &amp; Penn?</summary><p>Owners at The Eleven live on their own ten acres inside a working farm, with about 200 more acres of orchards, pastures, ponds and trails to wander, farm-to-table dining and the Grapevine pavilion, seasonal oyster roasts, and Cary State Forest to the north.</p></details>
       <details><summary>What is Agrarian Revival architecture?</summary><p>Agrarian Revival is the architectural language of The Eleven: homes drawn from North Florida's working farm buildings, with honest structure, steep metal roofs, deep porches used as primary rooms, authentic materials, farmstead ensembles of outbuildings, and orientation to breeze, light and landscape.</p></details>
-      <details><summary>Where is The Eleven in Jacksonville?</summary><p>The Eleven is at Congaree &amp; Penn, 11830 Old Kings Road, Jacksonville, Florida 32219, on the western edge of the farm with Cary State Forest along its northern border.</p></details>
+      <details><summary>Where is The Eleven in Jacksonville?</summary><p>The Eleven is at Congaree &amp; Penn, 11830 Old Kings Road, Jacksonville, Florida 32219, on the north side of the city. Cary State Forest wraps the farm's northern and western edges, and by car it is about 18 minutes to Jacksonville International Airport and 23 minutes to downtown.</p></details>
       <details><summary>How much does a Claim cost?</summary><p>As of December 2026, the remaining ten-acre Claims are priced from $750,000 to $1,050,000. The price is for the Claim (land) only; the home is designed and built separately.</p></details>
       <details><summary>How many Claims are still available?</summary><p>Seven of the eleven remain. Claims No. 2, 4 and 11 are sold, and a spec home is underway and available on Claim No. 10. There will only ever be eleven.</p></details>
       <details><summary>Can I keep horses or livestock?</summary><p>The Claims are agricultural and laid out for horses, chickens and other livestock. Allowances should be confirmed for each Claim with John Hillman.</p></details>
@@ -746,5 +792,6 @@
 }
 </script>
 <script src="assets/js/process.js?v=20261213" defer></script>
+<script src="assets/js/location.js?v=20261216" defer></script>
 </body>
 </html>
