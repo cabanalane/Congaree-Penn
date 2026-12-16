@@ -1,0 +1,47 @@
+/* The Eleven — site forms post to the Eleven Go High Level inbound-webhook workflow.
+   Sent form-encoded (no CORS preflight; the reply is opaque by design). Spam guard: a hidden
+   trap field and a minimum fill time. If sending fails, the note offers an email to John. */
+(function(){
+  var GHL = ''; // Go High Level inbound webhook URL for The Eleven
+  var EMAIL = 'john@cabanalane.com';
+  function finish(f, btn, ok, mail){
+    var done = f.querySelector('.done');
+    if (done && done.dataset.ok === undefined) done.dataset.ok = done.innerHTML;
+    f.classList.add('sent'); f.classList.toggle('failed', !ok);
+    if (ok){ btn.disabled = true; btn.innerHTML = 'Sent <span aria-hidden="true">&#10003;</span>'; done.innerHTML = done.dataset.ok; }
+    else {
+      btn.disabled = false; btn.textContent = 'Try again';
+      done.textContent = 'Your message didn’t go through. ';
+      var a = document.createElement('a'); a.href = mail; a.textContent = 'Email John directly';
+      done.appendChild(a); done.appendChild(document.createTextNode(', or call or text 843.475.6686.'));
+    }
+    try { done.scrollIntoView({block:'nearest', behavior:'smooth'}); } catch(e){}
+  }
+  document.querySelectorAll('form.eleven-form').forEach(function(f){
+    var trap = document.createElement('input');
+    trap.type = 'text'; trap.name = 'website_url'; trap.tabIndex = -1; trap.autocomplete = 'off';
+    trap.setAttribute('aria-hidden','true'); trap.style.cssText = 'position:absolute;left:-9999px;width:1px;height:1px;opacity:0';
+    f.appendChild(trap);
+    var opened = Date.now();
+    f.addEventListener('submit', function(e){
+      e.preventDefault();
+      f.querySelectorAll('[required]').forEach(function(i){ i.setAttribute('aria-invalid', i.checkValidity() ? 'false' : 'true'); });
+      if (!f.checkValidity()){ f.reportValidity(); return; }
+      var btn = f.querySelector('button[type=submit]');
+      var data = {}, fd = new FormData(f);
+      fd.forEach(function(v,k){ if (k === 'website_url') return; v = String(v).trim(); data[k] = data[k] ? data[k] + ', ' + v : v; });
+      var parts = (data.name || '').split(/\s+/); data.first_name = parts.shift() || ''; data.last_name = parts.join(' ');
+      data.form = f.dataset.form; data.page = location.href.split('#')[0]; data.page_title = document.title;
+      data.source = 'elevenjacksonville.com website'; data.submitted_at = new Date().toISOString();
+      var mail = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent('The Eleven: ' + data.form) +
+        '&body=' + encodeURIComponent(Object.keys(data).map(function(k){ return k + ': ' + data[k]; }).join('\n'));
+      if (trap.value || Date.now() - opened < 2500){ finish(f, btn, true, mail); return; }
+      if (typeof gtag === 'function') gtag('event', 'generate_lead', {form_type: data.form});
+      if (!GHL){ finish(f, btn, false, mail); return; }
+      btn.disabled = true; btn.textContent = 'Sending…';
+      fetch(GHL, {method:'POST', mode:'no-cors', body:new URLSearchParams(data)})
+        .then(function(){ finish(f, btn, true, mail); })
+        .catch(function(){ finish(f, btn, false, mail); });
+    });
+  });
+})();

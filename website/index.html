@@ -247,6 +247,7 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-8GHDRP9964"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-8GHDRP9964');</script>
 <script src="assets/js/analytics.js" defer></script>
+<script src="assets/js/forms.js" defer></script>
 <script src="https://link.msgsndr.com/js/external-tracking.js" data-tracking-id="tk_e88b2b9f334947c89f91d43d83b4c02f" defer></script>
 </head>
 <body>
@@ -703,6 +704,22 @@
 </section>
 
 <!-- QUESTIONS -->
+<section id="stay-in-touch" class="sec oat signup" aria-labelledby="signup-h">
+  <div class="wrap signup-in">
+    <div class="signup-copy">
+      <p class="ch">Letters from the farm</p>
+      <h2 id="signup-h" class="h2" style="font-size:clamp(32px,3.2vw,44px)">Stay close to <em>the land.</em></h2>
+      <p>Occasional notes on the Claims, the seasons on the farm and life at Congaree &amp; Penn. No noise, and you can leave any time.</p>
+    </div>
+    <form class="eleven-form signup-form" data-form="Stay in touch" novalidate>
+      <div class="fld"><label for="s-name">Name</label><input id="s-name" name="name" required autocomplete="name"></div>
+      <div class="fld"><label for="s-email">Email</label><input id="s-email" name="email" type="email" required autocomplete="email"></div>
+      <button class="btn btn-pine" type="submit">Keep me posted</button>
+      <p class="done" role="status">Thank you. Your first letter from the farm is on its way.</p>
+    </form>
+  </div>
+</section>
+
 <section id="faq" class="sec" aria-labelledby="faq-h">
   <div class="wrap">
     <p class="ch">Questions, answered</p>
@@ -746,6 +763,38 @@
       </picture>
       <div class="tag"><span class="nm">John A. Hillman</span><span class="lbl" style="font-size:10px">Developer &amp; Broker</span></div>
     </figure>
+  </div>
+
+  <div class="wrap contact">
+    <div class="contact-intro">
+      <p class="lbl">Start a conversation</p>
+      <h3>Tell John what you&rsquo;re <em>imagining.</em></h3>
+      <p>A Claim to build on, a Portfolio Home, or simply a Saturday walk with dirt on your boots. John replies personally, usually the same day.</p>
+      <ul class="direct"><li>Call or text <a href="tel:+18434756686">843.475.6686</a></li><li>11830 Old Kings Road, Jacksonville, Florida 32219</li></ul>
+    </div>
+    <form class="eleven-form contact-form" data-form="Start a conversation" novalidate>
+      <div class="f-row">
+        <div class="fld"><label for="c-name">Name</label><input id="c-name" name="name" required autocomplete="name"></div>
+        <div class="fld"><label for="c-phone">Cell</label><input id="c-phone" name="phone" type="tel" required autocomplete="tel"></div>
+      </div>
+      <div class="fld"><label for="c-email">Email</label><input id="c-email" name="email" type="email" required autocomplete="email"></div>
+      <fieldset class="fld chips-in">
+        <legend>I&rsquo;m interested in</legend>
+        <label><input type="checkbox" name="interest" value="A Claim to build on"><span>A Claim to build on</span></label>
+        <label><input type="checkbox" name="interest" value="A Portfolio Home"><span>A Portfolio Home</span></label>
+        <label><input type="checkbox" name="interest" value="The Idea House"><span>The Idea House</span></label>
+        <label><input type="checkbox" name="interest" value="Touring the farm"><span>Touring the farm</span></label>
+        <label><input type="checkbox" name="interest" value="I'm an agent with a buyer"><span>I&rsquo;m an agent with a buyer</span></label>
+      </fieldset>
+      <div class="f-row">
+        <div class="fld"><label for="c-when">Timeframe</label><select id="c-when" name="timeframe"><option>Just exploring</option><option>Within 6 months</option><option>6 to 12 months</option><option>A year or more</option></select></div>
+        <div class="fld"><label for="c-tour">Best time to walk the land</label><select id="c-tour" name="tour_preference"><option>Not sure yet</option><option>A weekday</option><option>A Saturday</option><option>A Sunday</option></select></div>
+      </div>
+      <div class="fld"><label for="c-msg">Message</label><textarea id="c-msg" name="message" rows="4"></textarea></div>
+      <button class="btn btn-brass" type="submit">Send to John</button>
+      <p class="note">Your details go only to John A. Hillman, Developer &amp; Broker, The Eleven at Congaree &amp; Penn.</p>
+      <p class="done" role="status">Thank you. John will be in touch personally, usually the same day.</p>
+    </form>
   </div>
 </section>
 
