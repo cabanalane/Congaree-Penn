@@ -7,8 +7,6 @@ author_role: Developer & Broker, The Eleven at Congaree & Penn
 date: 2026-06-14
 seo_title: Agrarian Revival: North Florida Farmhouse Architecture | The Eleven
 meta_description: Raised floors, deep porches, steep metal roofs: how North Florida's farm vernacular became Agrarian Revival, the climate-smart architecture of The Eleven.
-canonical: https://www.congareeandpenn.com/blog/why-every-beautiful-detail-works-the-architectural-logic-of-agrarian-revival
-original_name: Congaree & Penn
 hero: lake-bales-farmhouse-court-atkins-the-eleven
 hero_w: 1414
 hero_h: 913

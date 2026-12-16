@@ -7,8 +7,6 @@ author_role: Developer & Broker, The Eleven at Congaree & Penn
 date: 2026-06-13
 seo_title: Why We Stopped Adding and Started Preserving | The Eleven
 meta_description: Luxury is no longer what is added, but what is preserved. John A. Hillman on why The Eleven offers eleven ten-acre homesteads on a working Florida farm.
-canonical: https://www.congareeandpenn.com/blog/Blog%20Post%20Title%20One-3zaa9-zlxng-xbkmm-dws42
-original_name: Congaree & Penn
 hero: oyster-roast-fire-pit-pond-golden-hour-congaree-penn
 hero_w: 1600
 hero_h: 1067
