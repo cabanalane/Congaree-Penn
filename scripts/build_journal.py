@@ -61,6 +61,12 @@ def md(body):
             out.append(f"<h3>{E(block[4:])}</h3>")
         elif block.startswith("## "):
             out.append(f"<h2>{E(block[3:])}</h2>")
+        elif block.startswith("!fig "):
+            name, w, h, alt, cap = [x.strip() for x in block[5:].split("|", 4)]
+            out.append(f'<figure class="art-fig"><a href="{{UP}}assets/img/{name}-{w}.jpg">'
+                       f'<picture><source type="image/webp" srcset="{{UP}}assets/img/{name}-800.webp 800w, {{UP}}assets/img/{name}-{w}.webp {w}w" sizes="(max-width: 760px) 100vw, 720px">'
+                       f'<img src="{{UP}}assets/img/{name}-{w}.jpg" width="{w}" height="{h}" loading="lazy" decoding="async" alt="{E(alt)}"></picture></a>'
+                       f'<figcaption>{E(cap)}</figcaption></figure>')
         elif block.startswith("> "):
             out.append(f"<blockquote class=\"pull\"><p>{E(block[2:])}</p></blockquote>")
         else:
@@ -94,7 +100,7 @@ def head(title, desc, canonical, up, og_img, extra=""):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&amp;family=EB+Garamond:ital,wght@0,400;0,500;1,400&amp;family=Jost:wght@500&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{up}assets/css/site.css?v=20261216e">
+<link rel="stylesheet" href="{up}assets/css/site.css?v=20261216g">
 {extra}<script async src="https://www.googletagmanager.com/gtag/js?id=G-8GHDRP9964"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-8GHDRP9964');</script>
 <script src="{up}assets/js/analytics.js" defer></script>
@@ -186,7 +192,21 @@ def article_page(a, all_articles):
     if a["faq"]:
         ld["@graph"].append({"@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in a["faq"]]})
-    extra = '<meta property="og:type" content="article">\n<script type="application/ld+json">' + json.dumps(ld) + "</script>\n"
+    figs = re.findall(r"^!fig ([^|]+)\|(\d+)\|(\d+)\|([^|]+)\|", a["body"], re.M)
+    post = ld["@graph"][0]
+    if figs:
+        post["image"] = [og] + [{"@type": "ImageObject", "url": f"{SITE}/assets/img/{n.strip()}-{w}.jpg", "width": int(w), "height": int(h), "caption": al.strip()} for n, w, h, al in figs]
+    if a.get("keywords"):
+        post["keywords"] = a["keywords"]
+    if a.get("geo"):
+        lat, lon = [x.strip() for x in a["geo"].split(",")]
+        post["contentLocation"] = {"@type": "Place", "name": a.get("place_name", "Congaree & Penn"),
+            "address": {"@type": "PostalAddress", "streetAddress": "11830 Old Kings Road", "addressLocality": "Jacksonville", "addressRegion": "FL", "postalCode": "32219", "addressCountry": "US"},
+            "geo": {"@type": "GeoCoordinates", "latitude": float(lat), "longitude": float(lon)}}
+    if a.get("about"):
+        post["about"] = [{"@type": "Thing", "name": x.strip()} for x in a["about"].split(";")]
+    extra = (f'<meta name="keywords" content="{E(a["keywords"])}">\n' if a.get("keywords") else "")
+    extra += '<meta property="og:type" content="article">\n<script type="application/ld+json">' + json.dumps(ld) + "</script>\n"
     first = ""
     if a.get("canonical"):
         first = (f'<p class="art-origin">First published at <a href="{E(a["canonical"])}">{E(a.get("original_name", "the original"))}</a>.</p>')
@@ -209,7 +229,7 @@ def article_page(a, all_articles):
   </header>
   <figure class="art-hero">{pic(up, a['hero'], a['hero_w'], a['hero_h'], a['hero_alt'], eager=True)}</figure>
   <div class="wrap art-narrow art-body">
-{md(a['body'])}
+{md(a['body']).replace('{UP}', up)}
 {faq}
 {first}
   </div>

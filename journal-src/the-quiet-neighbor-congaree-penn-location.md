@@ -1,20 +1,28 @@
 ---
-title: The Quiet Neighbor: Where Congaree & Penn Sits, and Why It Matters
+title: Where Is Congaree & Penn? The Quiet Neighbor, the Farm and The Eleven
 slug: congaree-penn-location-cary-state-forest
 category: Agrarian Revival
 author: John A. Hillman
 author_role: Developer & Broker, The Eleven at Congaree & Penn
 date: 2026-12-16
-seo_title: Congaree & Penn Location: A Farm Beside Cary State Forest
-meta_description: Where is Congaree & Penn? A 330-acre Jacksonville farm bordered by Cary State Forest, 23 minutes from downtown, where Agrarian Revival is on full display.
+seo_title: Where Is Congaree & Penn? The Eleven, Jacksonville FL
+meta_description: Congaree & Penn is a 330-acre Jacksonville farm and agrihood beside Cary State Forest, 23 minutes from downtown, where Agrarian Revival is on full display.
+keywords: where is Congaree & Penn, Congaree and Penn location, The Eleven Jacksonville, Agrarian Revival, agrihood, Jacksonville agrihood, Florida agrihood, Cary State Forest, Thomas Creek, Old Kings Road, North Jacksonville farm homesites
+about: Congaree & Penn; The Eleven at Congaree & Penn; Agrarian Revival; Agrihood; Cary State Forest
+geo: 30.4483, -81.7867
+place_name: Congaree & Penn
 hero: the-eleven-lakes-drone-cary-state-forest
 hero_w: 1600
 hero_h: 1200
 hero_alt: Drone view across one of The Eleven's lakes, with live oaks, open pasture and the tree line of Cary State Forest beyond
-excerpt: Set apart, never far. A 330-acre farm on Jacksonville's north side, with a 7,540-acre state forest for a neighbor and the city 23 minutes away.
+excerpt: Set apart, never far. A 330-acre farm with a 7,540-acre state forest for a neighbor and the city 23 minutes away.
 faq:
   - q: Where is Congaree & Penn located?
     a: Congaree & Penn is a 330-acre working farm at 11830 Old Kings Road on the north side of Jacksonville, Florida. Cary State Forest borders the farm to the north and west. Downtown Jacksonville is about 23 minutes away and Jacksonville International Airport about 18.
+  - q: What is The Eleven?
+    a: The Eleven at Congaree & Penn is eleven ten-acre homesites, called Claims, set inside the farm. Owners build Agrarian Revival homes on their own land, with the farm and the forest around them.
+  - q: Is The Eleven an agrihood?
+    a: Yes, in the truest sense of the word. An agrihood is a community built around a working farm, and The Eleven is set inside one: eleven Claims on a 330-acre farm with lakes, pasture, gardens and a state forest next door.
   - q: What is next to The Eleven?
     a: Cary State Forest, a Florida state forest established in 1937. Its Thomas Creek tract, about 7,540 acres of conserved land, wraps the farm's northern and western edges, so those borders face forest rather than future development.
   - q: How far is The Eleven from the beach and the rest of Jacksonville?
@@ -22,15 +30,19 @@ faq:
   - q: What does Agrarian Revival mean at The Eleven?
     a: Agrarian Revival is the architecture and way of life behind The Eleven, drawn from North Florida's farm vernacular of deep porches, raised floors, steep metal roofs and buildings that belong to their land. At Congaree & Penn it is not a theme but a working farm you can walk.
 ---
-Congaree & Penn is a 330-acre working farm on the north side of Jacksonville, at 11830 Old Kings Road. Cary State Forest wraps its northern and western edges. Downtown is 23 minutes away. The Eleven, eleven ten-acre Claims set inside the farm, is where Agrarian Revival has found a home, and where it is on full display.
+Congaree & Penn is a 330-acre working farm on the north side of Jacksonville, Florida, at 11830 Old Kings Road. Cary State Forest wraps its northern and western edges, and downtown is 23 minutes away. The Eleven, eleven ten-acre Claims set inside the farm, is where Agrarian Revival has found a home, and where it is on full display.
 
 That is the short answer. The longer one is about what it feels like to live somewhere set apart, but never far.
+
+!fig congaree-penn-location-southeast-map|1440|1440|Map of the Southeast United States marking Congaree & Penn on the north side of Jacksonville, Florida|Where Florida begins: Congaree & Penn on Jacksonville's north side
 
 ## Set apart, never far
 
 Most places ask you to choose. You can have land, or you can have the city. You can have quiet, or you can have a good dinner reservation on a Tuesday. The north side of Jacksonville quietly refuses the choice.
 
 From the farm gate, the airport is 18 minutes. Downtown is 23. San Marco and Riverside, Taverna and Whole Foods, are both around 25. St. Johns Town Center is 34, Ponte Vedra Inn & Club 45, Jacksonville Beach 48, and the shops of downtown Fernandina Beach 52. Ten to thirty minutes reaches most of what you would want from a city.
+
+!fig congaree-penn-jacksonville-drive-times-map|1440|1440|Map of Jacksonville showing drive times from Congaree & Penn to the airport, downtown, San Marco, Riverside, St. Johns Town Center and the beaches|Drive times from the farm, weekday late morning
 
 And then you turn back onto Old Kings Road, and the city falls away behind the pines.
 
@@ -42,6 +54,8 @@ Every homesite has a neighbor. The question is who, and for how long.
 
 At The Eleven, the neighbor to the north and west is Cary State Forest, established in 1937 and kept by the State of Florida ever since. Its Thomas Creek tract, about 7,540 acres of conserved forest, runs right up to the farm's edge. It does not throw parties. It does not add a second story. It will not be sold to a developer next spring.
 
+!fig congaree-penn-farm-cary-state-forest-map|1440|1440|Map of the Congaree & Penn farm boundary with Cary State Forest's Thomas Creek tract wrapping its northern and western edges|Where the farm meets the forest
+
 It is, in the most literal sense, a priceless neighbor: one whose value is that it will stay exactly as it is. The forest's trails and roads are open for hiking, biking and riding, so the quiet next door is also somewhere to go.
 
 ## Ten acres, then 330, then 7,540
@@ -50,7 +64,15 @@ Here is the arithmetic of a Claim. Your own ten acres come first: room for the h
 
 Around them sit the farm's 330 acres: lakes, pasture, live oaks, the barns and gathering places that make Congaree & Penn a farm and not a subdivision. Owners walk it and share in its rhythm.
 
+!fig the-eleven-farm-map-within-cary-state-forest|1440|1440|Illustrated farm map of The Eleven at Congaree & Penn, its Claims and lakes, set within Cary State Forest|A farm within the forest: The Eleven at Congaree & Penn
+
 Beyond that, the forest. Seven and a half thousand acres of it, on two sides. Few homes anywhere in Florida stand inside that many layers of open land, and fewer still sit within half an hour of a major city.
+
+## An agrihood, in the truest sense
+
+The word agrihood gets used for many things now, often for a neighborhood with a community garden at the entrance. The Eleven is the older idea: a handful of homes set inside a working farm, where the farm comes first and the homes take their cues from it.
+
+Eleven Claims, ten acres each, on a 330-acre farm with a state forest next door. It is a Jacksonville agrihood that happens to be one of the quietest places in North Florida.
 
 ## Where Agrarian Revival is on full display
 
@@ -62,4 +84,4 @@ This is why location matters here more than it does almost anywhere. Agrarian Re
 
 ## Come see it in person
 
-The map tells part of the story. The rest is best told on foot, with the forest on one side and the farm on the other. Call or text John at 843.475.6686 to walk the land.
+The maps tell part of the story. The rest is best told on foot, with the forest on one side and the farm on the other. Call or text John at 843.475.6686 to walk the land.
