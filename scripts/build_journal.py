@@ -22,6 +22,7 @@ CATEGORIES = [
     ("claim-plans", "Claim Plans", "The Weekender Series, house plans and the Collective's designs."),
     ("from-the-lexicon", "From the Lexicon", "Claim, Dependency, Proving Up and the words we live by."),
     ("owning-a-claim", "Owning a Claim", "Plain guides to buying, building and living at The Eleven."),
+    ("competitors", "Competitors", "Congaree & Penn beside the other places bringing people back to the land, one at a time."),
 ]
 CAT_BY_NAME = {name: (slug, name, desc) for slug, name, desc in CATEGORIES}
 E = html.escape
@@ -79,6 +80,13 @@ def md(body):
                        f'<picture><source type="image/webp" srcset="{{UP}}assets/img/{name}-800.webp 800w, {{UP}}assets/img/{name}-{w}.webp {w}w" sizes="(max-width: 760px) 100vw, 720px">'
                        f'<img src="{{UP}}assets/img/{name}-{w}.jpg" width="{w}" height="{h}" loading="lazy" decoding="async" alt="{E(alt)}"></picture></a>'
                        f'<figcaption>{E(cap)}</figcaption></figure>')
+        elif block.startswith("!answer "):
+            out.append(f'<aside class="art-answer" aria-label="The short answer"><p class="lbl">The short answer</p><p>{inline(block[8:])}</p></aside>')
+        elif block.startswith("|"):
+            rows = [[c.strip() for c in r.strip().strip("|").split("|")] for r in block.splitlines() if not re.match(r"^\|[\s:|-]+\|$", r.strip())]
+            th = "".join(f'<th scope="col">{E(c)}</th>' for c in rows[0])
+            tb = "".join("<tr>" + f'<th scope="row">{E(r[0])}</th>' + "".join(f"<td>{E(c)}</td>" for c in r[1:]) + "</tr>" for r in rows[1:])
+            out.append(f'<div class="art-table-wrap"><table class="art-table"><thead><tr>{th}</tr></thead><tbody>{tb}</tbody></table></div>')
         elif block.startswith("> "):
             out.append(f"<blockquote class=\"pull\"><p>{E(block[2:])}</p></blockquote>")
         else:
@@ -101,6 +109,7 @@ def head(title, desc, canonical, up, og_img, extra=""):
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
 <link rel="canonical" href="{E(canonical)}">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#233025">
 <meta property="og:site_name" content="The Eleven at Congaree &amp; Penn">
 <meta property="og:title" content="{E(title)}">
@@ -112,7 +121,7 @@ def head(title, desc, canonical, up, og_img, extra=""):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&amp;family=EB+Garamond:ital,wght@0,400;0,500;1,400&amp;family=Jost:wght@500&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{up}assets/css/site.css?v=20261216g">
+<link rel="stylesheet" href="{up}assets/css/site.css?v=20261217a">
 {extra}<script async src="https://www.googletagmanager.com/gtag/js?id=G-8GHDRP9964"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-8GHDRP9964');</script>
 <script src="{up}assets/js/analytics.js" defer></script>
@@ -189,7 +198,7 @@ def article_page(a, all_articles):
     url = f"{SITE}/journal/{a['slug']}/"
     canonical = a.get("canonical") or url
     cslug, cname, _ = CAT_BY_NAME[a["category"]]
-    og = f"{SITE}/assets/img/{a['hero']}-{a['hero_w']}.jpg"
+    og = f"{SITE}/assets/img/{a['og_image']}" if a.get("og_image") else f"{SITE}/assets/img/{a['hero']}-{a['hero_w']}.jpg"
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "BlogPosting", "headline": a["title"], "description": a["meta_description"],
          "image": og, "datePublished": a["date"], "dateModified": a.get("modified", a["date"]),
@@ -218,6 +227,23 @@ def article_page(a, all_articles):
     if a.get("about"):
         post["about"] = [{"@type": "Thing", "name": x.strip()} for x in a["about"].split(";")]
     extra = (f'<meta name="keywords" content="{E(a["keywords"])}">\n' if a.get("keywords") else "")
+    words = len(re.sub(r"!fig[^\n]*|[|#>*-]", " ", a["body"]).split())
+    post["wordCount"] = words
+    post["inLanguage"] = "en-US"
+    post["isPartOf"] = {"@type": "Blog", "name": "The Eleven Journal", "url": SITE + "/journal/"}
+    post["author"]["url"] = SITE + "/"
+    if a.get("alt_title"):
+        post["alternativeHeadline"] = a["alt_title"]
+    if a.get("mentions"):
+        post["mentions"] = [dict(zip(("@type", "name", "url"), [y.strip() for y in x.split(",")])) for x in a["mentions"].split(";")]
+    tags = [t.strip() for t in a.get("tags", "").split(";") if t.strip()]
+    extra += f'<meta name="author" content="{E(a["author"])}">\n<meta property="og:url" content="{E(url)}">\n'
+    if a.get("og_image"):
+        extra += '<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n'
+    extra += f'<meta property="og:image:alt" content="{E(a["hero_alt"])}">\n'
+    extra += f'<meta property="article:published_time" content="{a["date"]}T09:00:00-05:00">\n<meta property="article:modified_time" content="{a.get("modified", a["date"])}T09:00:00-05:00">\n'
+    extra += f'<meta property="article:section" content="{E(cname)}">\n<meta property="article:author" content="{E(a["author"])}">\n' + "".join(f'<meta property="article:tag" content="{E(t)}">\n' for t in tags)
+    extra += f'<meta name="twitter:title" content="{E(a["seo_title"])}">\n<meta name="twitter:description" content="{E(a["meta_description"])}">\n<meta name="twitter:image" content="{E(og)}">\n'
     extra += '<meta property="og:type" content="article">\n<script type="application/ld+json">' + json.dumps(ld) + "</script>\n"
     first = ""
     if a.get("canonical"):
