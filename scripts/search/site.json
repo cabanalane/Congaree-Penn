@@ -1,0 +1,8 @@
+{
+  "base": "https://elevenjacksonville.com",
+  "site_dir": "website",
+  "url_style": "folders",
+  "skip": ["404.html"],
+  "gsc_site": "sc-domain:elevenjacksonville.com",
+  "timezone": "America/New_York"
+}
