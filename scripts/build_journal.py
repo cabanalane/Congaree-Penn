@@ -321,7 +321,7 @@ def main():
     open(os.path.join(WEB, "journal", "feed.xml"), "w", encoding="utf-8").write(
         f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>The Eleven Journal</title><link>{SITE}/journal/</link><description>Essays from The Eleven at Congaree &amp; Penn</description>{items}</channel></rss>\n')
     # sitemap (own-canonical pages only)
-    urls = [SITE + "/", SITE + "/journal/"] + [f"{SITE}/journal/{s}/" for s, _, _ in CATEGORIES if any(a["category"] == CAT_BY_NAME_REV[s] for a in arts)]
+    urls = [SITE + "/", SITE + "/plans/", SITE + "/journal/"] + [f"{SITE}/journal/{s}/" for s, _, _ in CATEGORIES if any(a["category"] == CAT_BY_NAME_REV[s] for a in arts)]
     urls += [f"{SITE}/journal/{a['slug']}/" for a in local if not a.get("canonical")]
     today = date.today().isoformat()
     open(os.path.join(WEB, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{u}</loc><lastmod>{today}</lastmod></url>\n" for u in urls) + "</urlset>\n")
