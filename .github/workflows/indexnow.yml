@@ -26,7 +26,7 @@ jobs:
               changed = []
           urls = set()
           for f in changed:
-              if f.endswith(".html") and not f.endswith("404.html"):
+              if f.endswith(".html") and not f.endswith("404.html") and not f.startswith("website/plans/"):  # /plans is gated + noindex
                   p = f[len("website/"):]
                   p = "" if p == "index.html" else p[:-len("index.html")] if p.endswith("index.html") else p
                   urls.add(f"{site}/{p}")
