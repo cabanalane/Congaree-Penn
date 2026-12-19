@@ -3,55 +3,78 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Cottage Collection by Court Atkins Group | The Eleven at Congaree &amp; Penn</title>
-<meta name="description" content="Eight guest cottage plans by Court Atkins Group for The Eleven at Congaree &amp; Penn, from 1,187 to 3,524 square feet. Request access to view the plans.">
+<title>The Plan Library | The Eleven at Congaree &amp; Penn</title>
+<meta name="description" content="The Plan Library at The Eleven: accessory buildings, cottages and farmhouse estates drawn by the architects of The Collective. Request access to view the plans.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#233025">
 <link rel="icon" type="image/png" href="/assets/img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&amp;family=EB+Garamond:ital,wght@0,400;0,500;1,400&amp;family=Jost:wght@500&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/site.css?v=20261219a">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261219b">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-8GHDRP9964"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-8GHDRP9964');</script>
 <style>
-.cc-hero{background:var(--pine);color:var(--ivory);text-align:center;padding:clamp(56px,9vw,120px) var(--gutter)}
-.cc-hero .lock{width:min(300px,70vw);margin:0 auto 8px}
-.cc-hero .lbl{color:var(--gold)}
-.cc-hero h1{font-size:clamp(44px,6.5vw,84px);margin:18px 0 10px}
-.cc-hero .rule{width:64px;height:1px;background:var(--brass);margin:22px auto}
-.cc-hero .sub{font-family:var(--display);font-style:italic;font-size:clamp(20px,2vw,26px);color:var(--sage-light);margin:0}
-.cc-intro{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,80px);padding-top:clamp(48px,7vw,96px);padding-bottom:clamp(48px,7vw,96px)}
-.cc-intro h2{font-size:clamp(40px,4.6vw,60px);margin:14px 0 22px}
-.cc-intro p:not(.lbl){margin:0 0 16px;color:var(--muted)}
-.credit{margin-top:28px;padding-top:20px;border-top:1px solid var(--rule)}
-.cc-intro .credit p.nm{font-family:var(--display);font-size:30px;margin:6px 0 4px}
-.credit p:not(.lbl){font-size:16px}
-.teaser{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
-.teaser li{display:flex;align-items:baseline;gap:16px;padding:14px 0;border-bottom:1px solid var(--rule)}
-.teaser .no,.sum .no{font-family:var(--label);font-size:11px;letter-spacing:.18em;color:var(--bronze);min-width:52px}
-.teaser b{font-family:var(--display);font-weight:500;font-size:26px;flex:1}
-.teaser span:last-child{font-variant-numeric:lining-nums tabular-nums;color:var(--muted)}
-.gate{background:var(--oat);border:1px solid var(--rule);padding:clamp(24px,4vw,40px);margin-top:28px}
-.gate h3{font-size:clamp(28px,3vw,38px);margin:10px 0 8px}
-.gate>p:not(.lbl){margin:0 0 22px;color:var(--muted)}
-.locked{display:none}
-body.unlocked .locked{display:block}
-body.unlocked .gate,body.unlocked .teaser{display:none}
+.pl-hero{background:var(--pine);color:var(--ivory);text-align:center;padding:clamp(48px,7vw,96px) var(--gutter) clamp(40px,5vw,64px)}
+.pl-hero .lock{width:min(240px,60vw);margin:0 auto 6px}
+.pl-hero .lbl{color:var(--gold)}
+.pl-hero h1{font-size:clamp(42px,6vw,76px);margin:14px 0 10px}
+.pl-hero p.sub{font-family:var(--display);font-style:italic;font-size:clamp(19px,1.8vw,24px);color:var(--sage-light);margin:0}
+/* collection tabs */
+.tabs{background:var(--pine-deep);position:sticky;top:0;z-index:5}
+.tabs .wrap{display:flex;gap:0;overflow-x:auto;scrollbar-width:none}
+.tabs a{flex:1 0 auto;display:block;padding:18px 22px 16px;text-align:center;color:var(--sage-light);text-decoration:none;border-bottom:3px solid transparent;font-family:var(--label);font-size:12px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;white-space:nowrap}
+.tabs a span{display:block;font-family:var(--display);font-style:italic;font-size:16px;letter-spacing:0;text-transform:none;color:var(--sage);margin-top:3px}
+.tabs a[aria-current=true]{color:var(--ivory);border-bottom-color:var(--brass)}
+.tabs a[aria-current=true] span{color:var(--gold)}
+/* collection intro */
+.c-intro{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);padding-top:clamp(44px,6vw,80px);padding-bottom:clamp(28px,4vw,48px)}
+.c-intro h2{font-size:clamp(38px,4.4vw,58px);margin:12px 0 18px}
+.c-intro .tagline{font-family:var(--display);font-style:italic;color:var(--bronze)}
+.c-intro p.tx{margin:0 0 16px;color:var(--muted)}
+.credit{margin-top:22px;padding-top:18px;border-top:1px solid var(--rule)}
+.credit p.nm{font-family:var(--display);font-size:28px;margin:6px 0 4px}
+.credit p.cn{font-size:16px;color:var(--muted);margin:0}
 .sum{width:100%;border-collapse:collapse;font-size:17px}
 .sum th{font-family:var(--label);font-weight:500;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--bronze);text-align:right;padding:0 0 10px 10px;border-bottom:1px solid var(--ink)}
 .sum th:nth-child(-n+2){text-align:left}
-.sum td{padding:12px 0 12px 10px;border-bottom:1px solid var(--rule);text-align:right;font-variant-numeric:lining-nums tabular-nums}
-.sum td.no{text-align:left;padding-left:0}
-.sum td.nm{text-align:left;font-family:var(--display);font-size:24px;line-height:1.05}
+.sum td{padding:11px 0 11px 10px;border-bottom:1px solid var(--rule);text-align:right;font-variant-numeric:lining-nums tabular-nums}
+.sum td.no{text-align:left;padding-left:0;font-family:var(--label);font-size:11px;letter-spacing:.16em;color:var(--bronze)}
+.sum td.nm{text-align:left;font-family:var(--display);font-size:23px;line-height:1.05}
 .sum td.nm a{color:var(--ink);text-decoration:none}
 .sum td.nm span{display:block;font-family:var(--body);font-size:14px;color:var(--quiet)}
 .sum td.g{font-weight:500}
 .fine{font-size:14px;font-style:italic;color:var(--quiet);margin:12px 0 0}
-.dl{margin-top:24px}
-.cots{border-top:1px solid var(--rule)}
-.cot{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(28px,4vw,60px);padding:clamp(48px,6vw,80px) 0;border-bottom:1px solid var(--rule);scroll-margin-top:20px}
-.cot h3{font-size:clamp(44px,5vw,64px);margin:10px 0 0}
+.dl{margin-top:22px}
+.soon{text-align:center;padding:clamp(48px,7vw,96px) 0;max-width:720px;margin:0 auto}
+.soon h2{font-size:clamp(38px,4.4vw,58px);margin:12px 0 10px}
+.soon .tagline{font-family:var(--display);font-style:italic;font-size:24px;color:var(--bronze);margin:0 0 14px}
+.soon p.tx{color:var(--muted);margin:0 0 10px}
+/* filter bar */
+.filters{display:flex;flex-wrap:wrap;gap:14px 18px;align-items:flex-end;padding:22px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.filters .fld{display:flex;flex-direction:column;gap:6px;flex:1 1 160px;min-width:0}
+.filters .fld.q{flex:2 1 240px}
+.filters label{font-family:var(--label);font-size:10px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--bronze)}
+.filters input,.filters select{font:inherit;font-size:17px;color:var(--ink);background:var(--paper);border:1px solid var(--rule);border-radius:0;padding:10px 12px;min-height:46px;width:100%}
+.filters .count{flex:0 0 auto;font-family:var(--label);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--quiet);padding-bottom:14px}
+.filters button{flex:0 0 auto;background:none;border:0;font-family:var(--label);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--bronze);cursor:pointer;padding:0 0 14px;text-decoration:underline;text-underline-offset:4px}
+/* grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:36px 30px;padding:36px 0 clamp(56px,7vw,96px)}
+.pcard{display:block;color:var(--ink);text-decoration:none}
+.pcard .th{background:#fff;border:1px solid var(--rule);padding:10px}
+.pcard .th img{width:100%;aspect-ratio:3/2;object-fit:contain}
+.pcard .th img.ph{object-fit:cover}
+.pcard .lbl{margin-top:14px;font-size:10px}
+.pcard h3{font-size:30px;margin-top:6px;transition:color .2s}
+.pcard:hover h3{color:var(--bronze)}
+.pcard .meta{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:8px;font-size:15px;color:var(--muted);font-variant-numeric:lining-nums}
+.pcard .by{font-size:14px;color:var(--quiet);font-style:italic;margin-top:4px}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:40px 0}
+/* detail */
+.detail{padding-top:28px;padding-bottom:clamp(56px,7vw,96px)}
+.back{font-family:var(--label);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--bronze);text-decoration:none}
+.cot{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(28px,4vw,60px);margin-top:24px}
+.cot h2{font-size:clamp(46px,5vw,66px);margin:10px 0 0}
 .gc{font-family:var(--display);font-style:italic;font-size:24px;color:var(--bronze);margin:2px 0 16px}
 .ln{color:var(--muted);margin:0 0 18px}
 .ccl{margin:0;border-top:1px solid var(--ink)}
@@ -63,16 +86,33 @@ body.unlocked .gate,body.unlocked .teaser{display:none}
 .plan{margin:0;background:#fbf8f0;border:1px solid var(--rule);padding:clamp(12px,2vw,28px);align-self:start}
 .plan a{display:block}
 .plan figcaption{font-family:var(--label);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--quiet);margin-top:12px}
-.cc-next{text-align:center;padding-top:clamp(48px,6vw,80px);padding-bottom:clamp(48px,6vw,80px)}.cc-next .nx{font-family:var(--display);font-size:clamp(30px,3.4vw,44px);margin:10px 0 8px}.cc-next .nx span{color:var(--brass)}.cc-next p:not(.lbl):not(.nx){color:var(--muted);margin:0}
+.pager{display:flex;justify-content:space-between;gap:20px;margin-top:44px;padding-top:22px;border-top:1px solid var(--rule)}
+.pager a{text-decoration:none;color:var(--ink);font-family:var(--display);font-size:24px}
+.pager a span{display:block;font-family:var(--label);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--bronze)}
+.pager a:last-child{text-align:right}
+/* gate */
+.gate-wrap{padding-top:clamp(44px,6vw,80px);padding-bottom:clamp(56px,7vw,96px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px)}
+.gate-wrap h2{font-size:clamp(38px,4.4vw,58px);margin:12px 0 18px}
+.gate-wrap p.tx{color:var(--muted);margin:0 0 14px}
+.gate-list{list-style:none;margin:18px 0 0;padding:0;border-top:1px solid var(--ink)}
+.gate-list li{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid var(--rule)}
+.gate-list b{font-family:var(--display);font-weight:500;font-size:24px}
+.gate-list span{font-family:var(--display);font-style:italic;color:var(--bronze);font-size:19px}
+.gate{background:var(--oat);border:1px solid var(--rule);padding:clamp(24px,4vw,40px)}
+.gate h3{font-size:clamp(28px,3vw,38px);margin:10px 0 8px}
+.gate p.tx{margin:0 0 22px;color:var(--muted)}
+body:not(.unlocked) #library{display:none}
+body.unlocked #gate{display:none}
 .cc-back{background:var(--pine);color:var(--ivory);padding:clamp(56px,8vw,100px) 0}
 .cc-back .cols{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(32px,6vw,90px)}
 .cc-back .lbl{color:var(--gold)}
-.cc-back h3{font-size:clamp(34px,3.6vw,46px);margin:10px 0 14px}
+.cc-back h3{font-size:clamp(32px,3.4vw,44px);margin:10px 0 14px}
 .cc-back p:not(.lbl){color:var(--sage-light);margin:0 0 12px}
 .cc-back a{color:var(--ivory)}
 .cc-back .btns{margin-top:22px}
 .cc-foot{background:var(--pine-deep);color:var(--sage);font-size:14px;text-align:center;padding:22px var(--gutter)}
-@media (max-width:860px){.cc-intro,.cot,.cc-back .cols{grid-template-columns:1fr}.sum th:nth-child(5),.sum td:nth-child(5){display:none}}
+[hidden]{display:none!important}
+@media (max-width:860px){.c-intro,.cot,.gate-wrap,.cc-back .cols{grid-template-columns:1fr}.sum th:nth-child(5),.sum td:nth-child(5){display:none}.tabs a{padding:14px 16px 12px}}
 </style>
 </head>
 <body>
@@ -87,205 +127,73 @@ body.unlocked .gate,body.unlocked .teaser{display:none}
   </div>
 </header>
 <main>
-<section class="cc-hero">
+<section class="pl-hero">
   <img class="lock" src="img/the-eleven-lockup-ivory.png" alt="The Eleven at Congaree &amp; Penn">
-  <p class="lbl">The Cottage Collection</p>
-  <h1>Cottages Made <em>for Living</em></h1>
-  <div class="rule" aria-hidden="true"></div>
-  <p class="sub">Eight guest cottages by Court Atkins Group</p>
+  <p class="lbl">The Plan Library</p>
+  <h1>Plans for every stage <em>of a Claim</em></h1>
+  <p class="sub">Drawn by the architects of The Collective</p>
 </section>
 
-<section class="wrap cc-intro">
+<nav class="tabs" aria-label="Plan collections"><div class="wrap" id="tabs"></div></nav>
+
+<!-- GATE (first visit) -->
+<section class="wrap gate-wrap" id="gate">
   <div>
-    <p class="lbl">Cottages Made for Living</p>
-    <h2>Start small. <em>Prove&nbsp;up.</em></h2>
-    <p>Every Claim at The Eleven begins with a first building. For many owners, it is a cottage: a place to sleep on the land while the main house is still on paper, and a place for family and friends once it is built.</p>
-    <p>Start with the cottage, live the land through a season or two, and let the farmstead grow from there. That is how a Claim is proved up.</p>
-    <div class="credit">
-      <p class="lbl">The collection is the work of</p>
-      <p class="nm">Court Atkins Group</p>
-      <p>Architects of Bluffton, South Carolina, and members of The Collective at The Eleven, who drew these eight cottages for living, not just visiting.</p>
-    </div>
+    <p class="lbl">Start small. Prove up.</p>
+    <h2>A library of plans <em>for the farmstead.</em></h2>
+    <p class="tx">Start with a cottage, add the buildings where the work is done, then build the farmhouse meant to last for generations.</p>
+    <ul class="gate-list" id="gate-list"></ul>
   </div>
-  <div>
-    <ul class="teaser"><li><span class="no">No. 01</span><b>Goodman</b><span>1,187 sq&nbsp;ft</span></li><li><span class="no">No. 02</span><b>Sebastian</b><span>1,360 sq&nbsp;ft</span></li><li><span class="no">No. 03</span><b>Lee</b><span>1,816 sq&nbsp;ft</span></li><li><span class="no">No. 04</span><b>Block</b><span>1,872 sq&nbsp;ft</span></li><li><span class="no">No. 05</span><b>Smith</b><span>2,062 sq&nbsp;ft</span></li><li><span class="no">No. 06</span><b>Rich</b><span>2,162 sq&nbsp;ft</span></li><li><span class="no">No. 07</span><b>Moore</b><span>2,572 sq&nbsp;ft</span></li><li><span class="no">No. 08</span><b>Ramsey</b><span>3,524 sq&nbsp;ft</span></li></ul>
-    <div class="gate" id="gate">
-      <p class="lbl">Request the plans</p>
-      <h3>See all eight <em>cottages.</em></h3>
-      <p>Floor plans, elevations, bedrooms, baths and square footage, plus the printable collection. Leave your name and John will open the door.</p>
-      <form class="eleven-form" data-form="Cottage Collection plans" novalidate>
-        <div class="f-row">
-          <div class="fld"><label for="p-name">Name</label><input id="p-name" name="name" required autocomplete="name"></div>
-          <div class="fld"><label for="p-phone">Cell</label><input id="p-phone" name="phone" type="tel" required autocomplete="tel"></div>
-        </div>
-        <div class="fld"><label for="p-email">Email</label><input id="p-email" name="email" type="email" required autocomplete="email"></div>
-        <fieldset class="fld chips-in">
-          <legend>I&rsquo;m</legend>
-          <label><input type="checkbox" name="interest" value="Considering a Claim"><span>Considering a Claim</span></label>
-          <label><input type="checkbox" name="interest" value="An owner at The Eleven"><span>An owner at The Eleven</span></label>
-          <label><input type="checkbox" name="interest" value="I'm an agent with a buyer"><span>An agent with a buyer</span></label>
-        </fieldset>
-        <input type="hidden" name="message" value="Requested access to The Cottage Collection by Court Atkins Group (elevenjacksonville.com/plans)">
-        <button class="btn btn-brass" type="submit">View the plans</button>
-        <p class="note">Your details go only to John A. Hillman, Developer &amp; Broker, The Eleven at Congaree &amp; Penn.</p>
-        <p class="done" role="status" tabindex="-1"><span><strong>Thank you.</strong> The plans are open below.</span></p>
-      </form>
-    </div>
-    <div class="locked" id="summary">
-      <table class="sum">
-        <thead><tr><th></th><th>Cottage</th><th>Beds</th><th>Baths</th><th>Heated sq&nbsp;ft</th><th>Under roof</th></tr></thead>
-        <tbody><tr><td class="no">No. 01</td><td class="nm"><a href="#goodman">Goodman</a><span>One story</span></td><td>1 + bunk</td><td>1.5</td><td>1,025</td><td class="g">1,187</td></tr><tr><td class="no">No. 02</td><td class="nm"><a href="#sebastian">Sebastian</a><span>One story with loft</span></td><td>2</td><td>2</td><td>1,047</td><td class="g">1,360</td></tr><tr><td class="no">No. 03</td><td class="nm"><a href="#lee">Lee</a><span>One story with loft</span></td><td>2</td><td>1–2</td><td>1,547</td><td class="g">1,816</td></tr><tr><td class="no">No. 04</td><td class="nm"><a href="#block">Block</a><span>Two story</span></td><td>2</td><td>2.5</td><td>1,419</td><td class="g">1,872</td></tr><tr><td class="no">No. 05</td><td class="nm"><a href="#smith">Smith</a><span>Two story</span></td><td>2</td><td>2</td><td>1,247</td><td class="g">2,062</td></tr><tr><td class="no">No. 06</td><td class="nm"><a href="#rich">Rich</a><span>One story</span></td><td>2</td><td>2</td><td>1,460</td><td class="g">2,162</td></tr><tr><td class="no">No. 07</td><td class="nm"><a href="#moore">Moore</a><span>Two story</span></td><td>2</td><td>2.5</td><td>1,960</td><td class="g">2,572</td></tr><tr><td class="no">No. 08</td><td class="nm"><a href="#ramsey">Ramsey</a><span>Two story</span></td><td>3</td><td>2.5</td><td>2,161</td><td class="g">3,524</td></tr></tbody>
-      </table>
-      <p class="fine">Ordered smallest to largest. &ldquo;Under roof&rdquo; is heated and cooled plus covered and enclosed area, gross, as drawn by the architect.</p>
-      <a class="btn btn-line dl" data-href="the-eleven-cottage-collection-court-atkins-group.pdf" download>Download the printable collection (PDF)</a>
-    </div>
+  <div class="gate">
+    <p class="lbl">Request the plans</p>
+    <h3>Open the <em>Plan Library.</em></h3>
+    <p class="tx">Floor plans, elevations, bedrooms, baths and square footage, plus printable collections. Leave your name and John will open the door.</p>
+    <form class="eleven-form" data-form="Plan Library sign-up" novalidate>
+      <div class="f-row">
+        <div class="fld"><label for="p-name">Name</label><input id="p-name" name="name" required autocomplete="name"></div>
+        <div class="fld"><label for="p-phone">Cell</label><input id="p-phone" name="phone" type="tel" required autocomplete="tel"></div>
+      </div>
+      <div class="fld"><label for="p-email">Email</label><input id="p-email" name="email" type="email" required autocomplete="email"></div>
+      <fieldset class="fld chips-in">
+        <legend>I&rsquo;m</legend>
+        <label><input type="checkbox" name="interest" value="Considering a Claim"><span>Considering a Claim</span></label>
+        <label><input type="checkbox" name="interest" value="An owner at The Eleven"><span>An owner at The Eleven</span></label>
+        <label><input type="checkbox" name="interest" value="I'm an agent with a buyer"><span>An agent with a buyer</span></label>
+      </fieldset>
+      <input type="hidden" name="collection" value="">
+      <input type="hidden" name="message" value="Requested access to The Plan Library (elevenjacksonville.com/plans)">
+      <button class="btn btn-brass" type="submit">Open the plans</button>
+      <p class="note">Your details go only to John A. Hillman, Developer &amp; Broker, The Eleven at Congaree &amp; Penn.</p>
+      <p class="done" role="status" tabindex="-1"><span><strong>Thank you.</strong> Opening the Plan Library&hellip;</span></p>
+    </form>
   </div>
 </section>
 
-<section class="wrap cots locked" aria-label="The cottages">
-<article class="cot" id="goodman">
-  <div class="cot-side">
-    <p class="lbl">No. 01 &middot; One story</p>
-    <h3>Goodman</h3><p class="gc">Guest Cottage</p>
-    <p class="ln">A screen porch, an open kitchen and living room under a sloped ceiling, a guest bedroom and a bunk room.</p>
-    <dl class="ccl">
-      <div><dt>Bedrooms</dt><dd>1 + bunk</dd></div>
-      <div><dt>Baths</dt><dd>1.5</dd></div>
-      <div><dt>Heated &amp; cooled</dt><dd>1,025 sq ft</dd></div>
-      <div><dt>Covered &amp; enclosed</dt><dd>162 sq ft</dd></div>
-      <div class="tot"><dt>Under roof</dt><dd>1,187 sq ft</dd></div>
-    </dl>
-    <figure class="elev"><picture><source type="image/webp" data-srcset="img/court-atkins-goodman-photo-cottage-the-eleven.webp"><img data-src="img/court-atkins-goodman-photo-cottage-the-eleven.jpg" alt="Photograph of the Goodman Guest Cottage by Court Atkins Group" class="" loading="lazy"></picture></figure>
-  </div>
-  <figure class="plan"><a data-href="img/court-atkins-goodman-plan-cottage-the-eleven.jpg" target="_blank" rel="noopener" aria-label="Open the Goodman floor plan full size"><picture><source type="image/webp" data-srcset="img/court-atkins-goodman-plan-cottage-the-eleven.webp"><img data-src="img/court-atkins-goodman-plan-cottage-the-eleven.jpg" alt="Floor plan of the Goodman Guest Cottage by Court Atkins Group" class="" loading="lazy"></picture></a><figcaption>Floor plan &middot; not to scale &middot; tap to enlarge</figcaption></figure>
-</article>
-<article class="cot" id="sebastian">
-  <div class="cot-side">
-    <p class="lbl">No. 02 &middot; One story with loft</p>
-    <h3>Sebastian</h3><p class="gc">Guest Cottage</p>
-    <p class="ln">A covered entry porch, two bedroom suites on either side of the living room, and a cart barn.</p>
-    <dl class="ccl">
-      <div><dt>Bedrooms</dt><dd>2</dd></div>
-      <div><dt>Baths</dt><dd>2</dd></div>
-      <div><dt>Heated &amp; cooled</dt><dd>1,047 sq ft</dd></div>
-      <div><dt>Covered &amp; enclosed</dt><dd>313 sq ft</dd></div>
-      <div class="tot"><dt>Under roof</dt><dd>1,360 sq ft</dd></div>
-    </dl>
-    <figure class="elev"><picture><source type="image/webp" data-srcset="img/court-atkins-sebastian-elev-cottage-the-eleven.webp"><img data-src="img/court-atkins-sebastian-elev-cottage-the-eleven.jpg" alt="Elevation of the Sebastian Guest Cottage by Court Atkins Group" class="" loading="lazy"></picture></figure>
-  </div>
-  <figure class="plan"><a data-href="img/court-atkins-sebastian-plan-cottage-the-eleven.jpg" target="_blank" rel="noopener" aria-label="Open the Sebastian floor plan full size"><picture><source type="image/webp" data-srcset="img/court-atkins-sebastian-plan-cottage-the-eleven.webp"><img data-src="img/court-atkins-sebastian-plan-cottage-the-eleven.jpg" alt="Floor plan of the Sebastian Guest Cottage by Court Atkins Group" class="" loading="lazy"></picture></a><figcaption>Floor plan &middot; not to scale &middot; tap to enlarge</figcaption></figure>
-</article>
-<article class="cot" id="lee">
-  <div class="cot-side">
-    <p class="lbl">No. 03 &middot; One story with loft</p>
-    <h3>Lee</h3><p class="gc">Guest Cottage</p>
-    <p class="ln">An entry porch and screened porch, a vaulted living room, and a loft above for a second guest bedroom.</p>
-    <dl class="ccl">
-      <div><dt>Bedrooms</dt><dd>2</dd></div>
-      <div><dt>Baths</dt><dd>1–2</dd></div>
-      <div><dt>Heated &amp; cooled</dt><dd>1,547 sq ft</dd></div>
-      <div><dt>Covered &amp; enclosed</dt><dd>269 sq ft</dd></div>
-      <div class="tot"><dt>Under roof</dt><dd>1,816 sq ft</dd></div>
-    </dl>
-    <figure class="elev"><picture><source type="image/webp" data-srcset="img/court-atkins-lee-elev-cottage-the-eleven.webp"><img data-src="img/court-atkins-lee-elev-cottage-the-eleven.jpg" alt="Elevation of the Lee Guest Cottage by Court Atkins Group" class="" loading="lazy"></picture></figure>
-  </div>
-  <figure class="plan"><a data-href="img/court-atkins-lee-plan-cottage-the-eleven.jpg" target="_blank" rel="noopener" aria-label="Open the Lee floor plan full size"><picture><source type="image/webp" data-srcset="img/court-atkins-lee-plan-cottage-the-eleven.webp"><img data-src="img/court-atkins-lee-plan-cottage-the-eleven.jpg" alt="Floor plan of the Lee Guest Cottage by Court Atkins Group" class="" loading="lazy"></picture></a><figcaption>Floor plan &middot; not to scale &middot; tap to enlarge</figcaption></figure>
-</article>
-<article class="cot" id="block">
-  <div class="cot-side">
-    <p class="lbl">No. 04 &middot; Two story</p>
-    <h3>Block</h3><p class="gc">Guest Cottage</p>
-    <p class="ln">A deep covered porch off the living and dining room, one guest bedroom down and one up.</p>
-    <dl class="ccl">
-      <div><dt>Bedrooms</dt><dd>2</dd></div>
-      <div><dt>Baths</dt><dd>2.5</dd></div>
-      <div><dt>Heated &amp; cooled</dt><dd>1,419 sq ft</dd></div>
-      <div><dt>Covered &amp; enclosed</dt><dd>453 sq ft</dd></div>
-      <div class="tot"><dt>Under roof</dt><dd>1,872 sq ft</dd></div>
-    </dl>
-    <figure class="elev"><picture><source type="image/webp" data-srcset="img/court-atkins-block-elev-cottage-the-eleven.webp"><img data-src="img/court-atkins-block-elev-cottage-the-eleven.jpg" alt="Elevation of the Block Guest Cottage by Court Atkins Group" class="" loading="lazy"></picture></figure>
-  </div>
-  <figure class="plan"><a data-href="img/court-atkins-block-plan-cottage-the-eleven.jpg" target="_blank" rel="noopener" aria-label="Open the Block floor plan full size"><picture><source type="image/webp" data-srcset="img/court-atkins-block-plan-cottage-the-eleven.webp"><img data-src="img/court-atkins-block-plan-cottage-the-eleven.jpg" alt="Floor plan of the Block Guest Cottage by Court Atkins Group" class="" loading="lazy"></picture></a><figcaption>Floor plan &middot; not to scale &middot; tap to enlarge</figcaption></figure>
-</article>
-<article class="cot" id="smith">
-  <div class="cot-side">
-    <p class="lbl">No. 05 &middot; Two story</p>
-    <h3>Smith</h3><p class="gc">Guest Cottage</p>
-    <p class="ln">A bedroom suite, garage and carport below; living, kitchen and a second suite above, opening to a screened porch.</p>
-    <dl class="ccl">
-      <div><dt>Bedrooms</dt><dd>2</dd></div>
-      <div><dt>Baths</dt><dd>2</dd></div>
-      <div><dt>Heated &amp; cooled</dt><dd>1,247 sq ft</dd></div>
-      <div><dt>Covered &amp; enclosed</dt><dd>815 sq ft</dd></div>
-      <div class="tot"><dt>Under roof</dt><dd>2,062 sq ft</dd></div>
-    </dl>
-    <figure class="elev"><picture><source type="image/webp" data-srcset="img/court-atkins-smith-elev-cottage-the-eleven.webp"><img data-src="img/court-atkins-smith-elev-cottage-the-eleven.jpg" alt="Elevation of the Smith Guest Cottage by Court Atkins Group" class="" loading="lazy"></picture></figure>
-  </div>
-  <figure class="plan"><a data-href="img/court-atkins-smith-plan-cottage-the-eleven.jpg" target="_blank" rel="noopener" aria-label="Open the Smith floor plan full size"><picture><source type="image/webp" data-srcset="img/court-atkins-smith-plan-cottage-the-eleven.webp"><img data-src="img/court-atkins-smith-plan-cottage-the-eleven.jpg" alt="Floor plan of the Smith Guest Cottage by Court Atkins Group" class="" loading="lazy"></picture></a><figcaption>Floor plan &middot; not to scale &middot; tap to enlarge</figcaption></figure>
-</article>
-<article class="cot" id="rich">
-  <div class="cot-side">
-    <p class="lbl">No. 06 &middot; One story</p>
-    <h3>Rich</h3><p class="gc">Guest Cottage</p>
-    <p class="ln">A great room between two bedroom suites, a covered front porch and an outdoor screened living room with a fireplace.</p>
-    <dl class="ccl">
-      <div><dt>Bedrooms</dt><dd>2</dd></div>
-      <div><dt>Baths</dt><dd>2</dd></div>
-      <div><dt>Heated &amp; cooled</dt><dd>1,460 sq ft</dd></div>
-      <div><dt>Covered &amp; enclosed</dt><dd>702 sq ft</dd></div>
-      <div class="tot"><dt>Under roof</dt><dd>2,162 sq ft</dd></div>
-    </dl>
-    <figure class="elev"><picture><source type="image/webp" data-srcset="img/court-atkins-rich-elev-cottage-the-eleven.webp"><img data-src="img/court-atkins-rich-elev-cottage-the-eleven.jpg" alt="Elevation of the Rich Guest Cottage by Court Atkins Group" class="" loading="lazy"></picture></figure>
-  </div>
-  <figure class="plan"><a data-href="img/court-atkins-rich-plan-cottage-the-eleven.jpg" target="_blank" rel="noopener" aria-label="Open the Rich floor plan full size"><picture><source type="image/webp" data-srcset="img/court-atkins-rich-plan-cottage-the-eleven.webp"><img data-src="img/court-atkins-rich-plan-cottage-the-eleven.jpg" alt="Floor plan of the Rich Guest Cottage by Court Atkins Group" class="" loading="lazy"></picture></a><figcaption>Floor plan &middot; not to scale &middot; tap to enlarge</figcaption></figure>
-</article>
-<article class="cot" id="moore">
-  <div class="cot-side">
-    <p class="lbl">No. 07 &middot; Two story</p>
-    <h3>Moore</h3><p class="gc">Guest Cottage</p>
-    <p class="ln">A primary bedroom on the main floor, a screened porch, a potting shed, and a second bedroom upstairs.</p>
-    <dl class="ccl">
-      <div><dt>Bedrooms</dt><dd>2</dd></div>
-      <div><dt>Baths</dt><dd>2.5</dd></div>
-      <div><dt>Heated &amp; cooled</dt><dd>1,960 sq ft</dd></div>
-      <div><dt>Covered &amp; enclosed</dt><dd>612 sq ft</dd></div>
-      <div class="tot"><dt>Under roof</dt><dd>2,572 sq ft</dd></div>
-    </dl>
-    <figure class="elev"><picture><source type="image/webp" data-srcset="img/court-atkins-moore-elev-cottage-the-eleven.webp"><img data-src="img/court-atkins-moore-elev-cottage-the-eleven.jpg" alt="Elevation of the Moore Guest Cottage by Court Atkins Group" class="" loading="lazy"></picture></figure>
-  </div>
-  <figure class="plan"><a data-href="img/court-atkins-moore-plan-cottage-the-eleven.jpg" target="_blank" rel="noopener" aria-label="Open the Moore floor plan full size"><picture><source type="image/webp" data-srcset="img/court-atkins-moore-plan-cottage-the-eleven.webp"><img data-src="img/court-atkins-moore-plan-cottage-the-eleven.jpg" alt="Floor plan of the Moore Guest Cottage by Court Atkins Group" class="" loading="lazy"></picture></a><figcaption>Floor plan &middot; not to scale &middot; tap to enlarge</figcaption></figure>
-</article>
-<article class="cot" id="ramsey">
-  <div class="cot-side">
-    <p class="lbl">No. 08 &middot; Two story</p>
-    <h3>Ramsey</h3><p class="gc">Guest Cottage</p>
-    <p class="ln">A wraparound porch and screened porch, a mud room, the primary bedroom down and two bedrooms up.</p>
-    <dl class="ccl">
-      <div><dt>Bedrooms</dt><dd>3</dd></div>
-      <div><dt>Baths</dt><dd>2.5</dd></div>
-      <div><dt>Heated &amp; cooled</dt><dd>2,161 sq ft</dd></div>
-      <div><dt>Covered &amp; enclosed</dt><dd>1,363 sq ft</dd></div>
-      <div class="tot"><dt>Under roof</dt><dd>3,524 sq ft</dd></div>
-    </dl>
-    <figure class="elev"><picture><source type="image/webp" data-srcset="img/court-atkins-ramsey-elev-cottage-the-eleven.webp"><img data-src="img/court-atkins-ramsey-elev-cottage-the-eleven.jpg" alt="Elevation of the Ramsey Guest Cottage by Court Atkins Group" class="" loading="lazy"></picture></figure>
-  </div>
-  <figure class="plan"><a data-href="img/court-atkins-ramsey-plan-cottage-the-eleven.jpg" target="_blank" rel="noopener" aria-label="Open the Ramsey floor plan full size"><picture><source type="image/webp" data-srcset="img/court-atkins-ramsey-plan-cottage-the-eleven.webp"><img data-src="img/court-atkins-ramsey-plan-cottage-the-eleven.jpg" alt="Floor plan of the Ramsey Guest Cottage by Court Atkins Group" class="" loading="lazy"></picture></a><figcaption>Floor plan &middot; not to scale &middot; tap to enlarge</figcaption></figure>
-</article>
-</section>
-
-<section class="wrap cc-next locked">
-  <p class="lbl">Next in the library</p>
-  <p class="nx">Dependencies <span>&middot;</span> Farmhouse Estates</p>
-  <p>Barns, studios and workshops, and the farmhouse at the heart of a Claim. You&rsquo;ll be the first to see them.</p>
-</section>
+<!-- LIBRARY (after sign-up) -->
+<div id="library">
+  <section id="view-list">
+    <div class="wrap" id="coll-intro"></div>
+    <div class="wrap" id="browse">
+      <div class="filters" role="search">
+        <div class="fld q"><label for="f-q">Search</label><input id="f-q" type="search" placeholder="Plan name, room, feature"></div>
+        <div class="fld"><label for="f-size">Size under roof</label><select id="f-size"><option value="">Any size</option><option value="0-1500">Under 1,500 sq ft</option><option value="1500-2500">1,500 to 2,500</option><option value="2500-3500">2,500 to 3,500</option><option value="3500-99999">3,500 and up</option></select></div>
+        <div class="fld"><label for="f-beds">Bedrooms</label><select id="f-beds"><option value="">Any</option><option value="1">1+</option><option value="2">2+</option><option value="3">3+</option><option value="4">4+</option></select></div>
+        <div class="fld"><label for="f-arch">Architect</label><select id="f-arch"><option value="">All architects</option></select></div>
+        <span class="count" id="count"></span>
+        <button type="button" id="f-clear">Clear</button>
+      </div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+  <section class="wrap detail" id="view-detail" hidden></section>
+</div>
 
 <section class="cc-back">
   <div class="wrap cols">
     <div>
-      <p class="lbl">Designed by</p>
-      <h3>Court Atkins Group</h3>
-      <p>Residential, commercial and interiors architecture from Bluffton, South Carolina. A member of The Collective at The Eleven, the firm created this Cottage Collection for living on the land.</p>
-      <p><a href="https://www.courtatkins.com/" rel="noopener" target="_blank">courtatkins.com</a></p>
+      <p class="lbl">The Collective</p>
+      <h3>Architects of The Eleven</h3>
+      <p>The Cottage Collection is the work of Court Atkins Group, residential, commercial and interiors architects of Bluffton, South Carolina. <a href="https://www.courtatkins.com/" rel="noopener" target="_blank">courtatkins.com</a></p>
     </div>
     <div>
       <p class="lbl">Walk the land</p>
@@ -296,28 +204,104 @@ body.unlocked .gate,body.unlocked .teaser{display:none}
   </div>
 </section>
 </main>
-<footer class="cc-foot">Plans and renderings are illustrative and not to scale. Areas as drawn by the architect. Designs &copy; Court Atkins Group. &copy;2014&ndash;2026 Congaree and Penn.</footer>
+<footer class="cc-foot">Plans and renderings are illustrative and not to scale. Areas as drawn by the architect. Designs &copy; their architects. &copy;2014&ndash;2026 Congaree and Penn.</footer>
+
+<script type="application/json" id="plans-data">{"collections": [{"id": "accessory", "label": "Accessory Buildings", "kicker": "Dependencies", "tag": "Where the work is done.", "intro": "Barns, studios, workshops and the buildings that keep a farmstead running, each named for the work it does."}, {"id": "cottages", "label": "Cottages", "kicker": "The Cottage Collection", "tag": "Prove up to get started.", "intro": "Every Claim begins with a first building. For many owners it is a cottage: a place to sleep on the land while the main house is still on paper, and a place for family and friends once it is built. Start with the cottage, live the land through a season or two, and let the farmstead grow from there.", "credit": "Court Atkins Group", "creditNote": "Architects of Bluffton, South Carolina, and members of The Collective at The Eleven, who drew these eight cottages for living, not just visiting.", "pdf": "the-eleven-cottage-collection-court-atkins-group.pdf"}, {"id": "farmhouse", "label": "Farmhouse Estates", "kicker": "The Main House", "tag": "Built for generations.", "intro": "Deep porches, honest materials and room for everyone who comes home: the farmhouse at the heart of a Claim."}], "plans": [{"id": "goodman", "name": "Goodman", "type": "Guest Cottage", "collection": "cottages", "architect": "Court Atkins Group", "levels": "One story", "beds": "1 + bunk", "baths": "1.5", "hc": 1025, "ce": 162, "gross": 1187, "line": "A screen porch, an open kitchen and living room under a sloped ceiling, a guest bedroom and a bunk room.", "elev": "img/court-atkins-goodman-photo-cottage-the-eleven", "plan": "img/court-atkins-goodman-plan-cottage-the-eleven", "photo": true}, {"id": "sebastian", "name": "Sebastian", "type": "Guest Cottage", "collection": "cottages", "architect": "Court Atkins Group", "levels": "One story with loft", "beds": "2", "baths": "2", "hc": 1047, "ce": 313, "gross": 1360, "line": "A covered entry porch, two bedroom suites on either side of the living room, and a cart barn.", "elev": "img/court-atkins-sebastian-elev-cottage-the-eleven", "plan": "img/court-atkins-sebastian-plan-cottage-the-eleven", "photo": false}, {"id": "lee", "name": "Lee", "type": "Guest Cottage", "collection": "cottages", "architect": "Court Atkins Group", "levels": "One story with loft", "beds": "2", "baths": "1–2", "hc": 1547, "ce": 269, "gross": 1816, "line": "An entry porch and screened porch, a vaulted living room, and a loft above for a second guest bedroom.", "elev": "img/court-atkins-lee-elev-cottage-the-eleven", "plan": "img/court-atkins-lee-plan-cottage-the-eleven", "photo": false}, {"id": "block", "name": "Block", "type": "Guest Cottage", "collection": "cottages", "architect": "Court Atkins Group", "levels": "Two story", "beds": "2", "baths": "2.5", "hc": 1419, "ce": 453, "gross": 1872, "line": "A deep covered porch off the living and dining room, one guest bedroom down and one up.", "elev": "img/court-atkins-block-elev-cottage-the-eleven", "plan": "img/court-atkins-block-plan-cottage-the-eleven", "photo": false}, {"id": "smith", "name": "Smith", "type": "Guest Cottage", "collection": "cottages", "architect": "Court Atkins Group", "levels": "Two story", "beds": "2", "baths": "2", "hc": 1247, "ce": 815, "gross": 2062, "line": "A bedroom suite, garage and carport below; living, kitchen and a second suite above, opening to a screened porch.", "elev": "img/court-atkins-smith-elev-cottage-the-eleven", "plan": "img/court-atkins-smith-plan-cottage-the-eleven", "photo": false}, {"id": "rich", "name": "Rich", "type": "Guest Cottage", "collection": "cottages", "architect": "Court Atkins Group", "levels": "One story", "beds": "2", "baths": "2", "hc": 1460, "ce": 702, "gross": 2162, "line": "A great room between two bedroom suites, a covered front porch and an outdoor screened living room with a fireplace.", "elev": "img/court-atkins-rich-elev-cottage-the-eleven", "plan": "img/court-atkins-rich-plan-cottage-the-eleven", "photo": false}, {"id": "moore", "name": "Moore", "type": "Guest Cottage", "collection": "cottages", "architect": "Court Atkins Group", "levels": "Two story", "beds": "2", "baths": "2.5", "hc": 1960, "ce": 612, "gross": 2572, "line": "A primary bedroom on the main floor, a screened porch, a potting shed, and a second bedroom upstairs.", "elev": "img/court-atkins-moore-elev-cottage-the-eleven", "plan": "img/court-atkins-moore-plan-cottage-the-eleven", "photo": false}, {"id": "ramsey", "name": "Ramsey", "type": "Guest Cottage", "collection": "cottages", "architect": "Court Atkins Group", "levels": "Two story", "beds": "3", "baths": "2.5", "hc": 2161, "ce": 1363, "gross": 3524, "line": "A wraparound porch and screened porch, a mud room, the primary bedroom down and two bedrooms up.", "elev": "img/court-atkins-ramsey-elev-cottage-the-eleven", "plan": "img/court-atkins-ramsey-plan-cottage-the-eleven", "photo": false}]}</script>
 <script src="/assets/js/forms.js"></script>
 <script src="/assets/js/analytics.js"></script>
 <script>
-/* Soft gate: plans load only after the form is sent; the browser remembers the visitor. */
+/* The Plan Library. Add a plan: one entry in #plans-data (collection, architect, sizes, images). */
 (function(){
   var KEY='eleven_cottage_plans';
-  function unlock(){
-    document.body.classList.add('unlocked');
-    document.querySelectorAll('[data-srcset]').forEach(function(s){ s.srcset=s.dataset.srcset; });
-    document.querySelectorAll('img[data-src]').forEach(function(i){ i.src=i.dataset.src; });
-    document.querySelectorAll('a[data-href]').forEach(function(a){ a.href=a.dataset.href; });
-    try{ localStorage.setItem(KEY,'1'); }catch(e){}
+  var D=JSON.parse(document.getElementById('plans-data').textContent);
+  var P=D.plans, COLS=D.collections;
+  var $=function(id){return document.getElementById(id);};
+  var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});};
+  var fmt=function(n){return n.toLocaleString('en-US');};
+  var inCol=function(c){return P.filter(function(p){return p.collection===c;});};
+  var unlocked=false; try{unlocked=localStorage.getItem(KEY)==='1';}catch(e){}
+
+  // tabs + gate list
+  var tabs=$('tabs');
+  tabs.innerHTML='<a href="#all" data-c="all">All plans<span>'+P.length+' plans</span></a>'+COLS.map(function(c){
+    var n=inCol(c.id).length; return '<a href="#'+c.id+'" data-c="'+c.id+'">'+esc(c.label)+'<span>'+(n?n+' plans':'Coming soon')+'</span></a>';}).join('');
+  $('gate-list').innerHTML=COLS.map(function(c){var n=inCol(c.id).length;
+    return '<li><b>'+esc(c.label)+'</b><span>'+(n?n+' plans':'coming soon')+'</span></li>';}).join('');
+  // architects
+  var arch=[]; P.forEach(function(p){if(arch.indexOf(p.architect)<0)arch.push(p.architect);});
+  $('f-arch').innerHTML+=arch.sort().map(function(a){return '<option>'+esc(a)+'</option>';}).join('');
+
+  function pic(base,alt,cls){return '<picture><source type="image/webp" srcset="'+base+'.webp"><img src="'+base+'.jpg" alt="'+esc(alt)+'" loading="lazy"'+(cls?' class="'+cls+'"':'')+'></picture>';}
+  var cur='all';
+  function intro(c){
+    var box=$('coll-intro'); var col=COLS.filter(function(x){return x.id===c;})[0];
+    $('browse').hidden=false;
+    if(!col){box.innerHTML='';return;}
+    var list=inCol(c);
+    if(!list.length){ $('browse').hidden=true;
+      box.innerHTML='<div class="soon"><p class="lbl">'+esc(col.kicker)+'</p><h2>'+esc(col.label)+'</h2><p class="tagline">'+esc(col.tag)+'</p><p class="tx">'+esc(col.intro)+'</p><p class="tx">This collection is being drawn now. You&rsquo;ll be the first to see it.</p><p style="margin-top:24px"><a class="btn btn-line" href="#cottages">Browse the Cottages</a></p></div>'; return; }
+    list=list.slice().sort(function(a,b){return a.gross-b.gross;});
+    var rows=list.map(function(p,i){return '<tr><td class="no">No. '+String(i+1).padStart(2,'0')+'</td><td class="nm"><a href="#plan/'+p.id+'">'+esc(p.name)+'</a><span>'+esc(p.levels)+'</span></td><td>'+esc(p.beds)+'</td><td>'+esc(p.baths)+'</td><td>'+fmt(p.hc)+'</td><td class="g">'+fmt(p.gross)+'</td></tr>';}).join('');
+    box.innerHTML='<div class="c-intro"><div><p class="lbl">'+esc(col.kicker)+'</p><h2>'+esc(col.label)+' <em class="tagline">'+esc(col.tag)+'</em></h2><p class="tx">'+esc(col.intro)+'</p>'+
+      (col.credit?'<div class="credit"><p class="lbl">The collection is the work of</p><p class="nm">'+esc(col.credit)+'</p><p class="cn">'+esc(col.creditNote)+'</p></div>':'')+
+      '</div><div><table class="sum"><thead><tr><th></th><th>Plan</th><th>Beds</th><th>Baths</th><th>Heated sq&nbsp;ft</th><th>Under roof</th></tr></thead><tbody>'+rows+'</tbody></table>'+
+      '<p class="fine">&ldquo;Under roof&rdquo; is heated and cooled plus covered and enclosed area, gross, as drawn by the architect.</p>'+
+      (col.pdf?'<a class="btn btn-line dl" href="'+col.pdf+'" download>Download the printable collection (PDF)</a>':'')+'</div></div>';
   }
-  try{ if(localStorage.getItem(KEY)==='1'){ unlock(); return; } }catch(e){}
-  var f=document.querySelector('#gate form');
+  function grid(){
+    var q=$('f-q').value.trim().toLowerCase(), sz=$('f-size').value, bd=+$('f-beds').value||0, ar=$('f-arch').value;
+    var lo=0,hi=1e9; if(sz){var s=sz.split('-');lo=+s[0];hi=+s[1];}
+    var list=P.filter(function(p){
+      if(cur!=='all'&&p.collection!==cur)return false;
+      if(p.gross<lo||p.gross>=hi)return false;
+      if(bd&&parseInt(p.beds,10)<bd)return false;
+      if(ar&&p.architect!==ar)return false;
+      if(q&&(p.name+' '+p.type+' '+p.line+' '+p.levels+' '+p.architect).toLowerCase().indexOf(q)<0)return false;
+      return true;}).sort(function(a,b){return a.gross-b.gross;});
+    $('count').textContent=list.length+(list.length===1?' plan':' plans');
+    $('grid').innerHTML=list.length?list.map(function(p){
+      var col=COLS.filter(function(c){return c.id===p.collection;})[0];
+      return '<a class="pcard" href="#plan/'+p.id+'"><div class="th">'+pic(p.elev,p.name+' '+p.type,p.photo?'ph':'')+'</div><p class="lbl">'+esc(col.label)+' &middot; '+esc(p.levels)+'</p><h3>'+esc(p.name)+'</h3>'+
+        '<div class="meta"><span>'+esc(p.beds)+' bed</span><span>'+esc(p.baths)+' bath</span><span>'+fmt(p.gross)+' sq ft under roof</span></div><p class="by">'+esc(p.architect)+'</p></a>';}).join('')
+      :'<p class="empty">No plans match those filters yet. <a href="#" id="f-clear2">Clear the filters</a></p>';
+    var c2=$('f-clear2'); if(c2)c2.onclick=function(e){e.preventDefault();clear();};
+  }
+  function clear(){['f-q','f-size','f-beds','f-arch'].forEach(function(i){$(i).value='';});grid();}
+  ['f-q','f-size','f-beds','f-arch'].forEach(function(i){$(i).addEventListener('input',grid);});
+  $('f-clear').onclick=clear;
+
+  function detail(id){
+    var p=P.filter(function(x){return x.id===id;})[0]; if(!p){location.hash='#all';return;}
+    var col=COLS.filter(function(c){return c.id===p.collection;})[0];
+    var sib=P.filter(function(x){return x.collection===p.collection;}).sort(function(a,b){return a.gross-b.gross;});
+    var i=sib.indexOf(p), prev=sib[i-1], next=sib[i+1];
+    var v=$('view-detail');
+    v.innerHTML='<a class="back" href="#'+p.collection+'">&larr; All '+esc(col.label)+'</a>'+
+     '<article class="cot"><div><p class="lbl">'+esc(col.label)+' &middot; '+esc(p.levels)+'</p><h2>'+esc(p.name)+'</h2><p class="gc">'+esc(p.type)+' &middot; '+esc(p.architect)+'</p><p class="ln">'+esc(p.line)+'</p>'+
+     '<dl class="ccl"><div><dt>Bedrooms</dt><dd>'+esc(p.beds)+'</dd></div><div><dt>Baths</dt><dd>'+esc(p.baths)+'</dd></div><div><dt>Heated &amp; cooled</dt><dd>'+fmt(p.hc)+' sq ft</dd></div><div><dt>Covered &amp; enclosed</dt><dd>'+fmt(p.ce)+' sq ft</dd></div><div class="tot"><dt>Under roof</dt><dd>'+fmt(p.gross)+' sq ft</dd></div></dl>'+
+     '<figure class="elev">'+pic(p.elev,(p.photo?'Photograph':'Elevation')+' of the '+p.name+' '+p.type+' by '+p.architect)+'</figure></div>'+
+     '<figure class="plan"><a href="'+p.plan+'.jpg" target="_blank" rel="noopener" aria-label="Open the '+esc(p.name)+' floor plan full size">'+pic(p.plan,'Floor plan of the '+p.name+' '+p.type+' by '+p.architect)+'</a><figcaption>Floor plan &middot; not to scale &middot; tap to enlarge</figcaption></figure></article>'+
+     '<nav class="pager">'+(prev?'<a href="#plan/'+prev.id+'"><span>&larr; Previous</span>'+esc(prev.name)+'</a>':'<span></span>')+(next?'<a href="#plan/'+next.id+'"><span>Next &rarr;</span>'+esc(next.name)+'</a>':'<span></span>')+'</nav>';
+    if(typeof gtag==='function')gtag('event','plan_view',{plan:p.name,collection:col.label});
+    return p.collection;
+  }
+  function route(){
+    var h=location.hash.replace(/^#/,'')||'all', tab;
+    if(h.indexOf('plan/')===0){ tab=detail(h.slice(5)); $('view-list').hidden=true; $('view-detail').hidden=false; }
+    else { tab=(h==='all'||COLS.some(function(c){return c.id===h;}))?h:'all'; cur=tab; $('view-detail').hidden=true; $('view-list').hidden=false; intro(tab); grid(); }
+    [].forEach.call(tabs.querySelectorAll('a'),function(a){a.setAttribute('aria-current',a.dataset.c===tab?'true':'false');});
+    var f=document.querySelector('#gate input[name=collection]'); if(f)f.value=tab;
+  }
+  window.addEventListener('hashchange',function(){route(); if(unlocked)window.scrollTo({top:document.querySelector('.tabs').offsetTop,behavior:'smooth'});});
+  function unlock(){unlocked=true;document.body.classList.add('unlocked');try{localStorage.setItem(KEY,'1');}catch(e){}route();}
+  if(unlocked){document.body.classList.add('unlocked');}
+  route();
+  var form=document.querySelector('#gate form');
   new MutationObserver(function(){
-    if(f.classList.contains('sent') && !f.classList.contains('failed')){
-      if(typeof gtag==='function') gtag('event','plans_unlocked',{collection:'Cottage Collection'});
-      setTimeout(function(){ unlock(); document.getElementById('summary').scrollIntoView({behavior:'smooth',block:'start'}); },900);
-    }
-  }).observe(f,{attributes:true,attributeFilter:['class']});
+    if(form.classList.contains('sent')&&!form.classList.contains('failed')){
+      if(typeof gtag==='function')gtag('event','plans_unlocked',{source:'plans page'});
+      setTimeout(function(){unlock();window.scrollTo({top:document.querySelector('.tabs').offsetTop,behavior:'smooth'});},900);
+    }}).observe(form,{attributes:true,attributeFilter:['class']});
 })();
 </script>
 </body>
