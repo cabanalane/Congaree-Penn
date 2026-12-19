@@ -28,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&amp;family=EB+Garamond:ital,wght@0,400;0,500;1,400&amp;family=Jost:wght@500&amp;display=swap" rel="stylesheet">
 <link rel="preload" as="image" type="image/webp" href="assets/img/live-oaks-spanish-moss-dog-days-congaree-penn-1822.webp" imagesrcset="assets/img/live-oaks-spanish-moss-dog-days-congaree-penn-800.webp 800w, assets/img/live-oaks-spanish-moss-dog-days-congaree-penn-1400.webp 1400w, assets/img/live-oaks-spanish-moss-dog-days-congaree-penn-1822.webp 1822w" imagesizes="100vw">
-<link rel="stylesheet" href="assets/css/site.css?v=20261219b">
+<link rel="stylesheet" href="assets/css/site.css?v=20261219c">
 
 <script type="application/ld+json">
 {
@@ -266,6 +266,7 @@
         <li><a href="#land">The Land</a></li>
         <li><a href="#life">The Life</a></li>
         <li><a href="#architecture">Architecture</a></li>
+        <li><a href="#plans">Plans</a></li>
         <li><a href="journal/index.html">Journal</a></li>
         <li><a class="btn btn-pine" href="#visit">Schedule a Tour</a></li>
       </ul>
@@ -570,8 +571,6 @@
           <li>The farmstead ensemble</li>
           <li>Connection to landscape</li>
         </ol>
-        <p style="margin-top:22px"><a class="lbl" href="journal/why-every-beautiful-detail-works/index.html">Read the essay &#8594;</a></p>
-        <p style="margin-top:12px"><a class="lbl" href="https://www.agrarianrevival.com/">More at agrarianrevival.com &#8594;</a></p>
       </div>
     </div>
 
@@ -628,6 +627,7 @@
         <button type="button" class="btn btn-brass" data-c="all" id="pl-open">Sign up to see the plans</button>
         <p>Free with a short form. You&rsquo;ll go straight to the Plan Library.</p>
       </div>
+      <p class="pl-count" id="pl-count"><span class="n">16 plans</span> in the library and growing &middot; 11 cottages &middot; 4 farmhouse estates &middot; 1 accessory building &middot; by the architects of The Collective</p>
       <form class="eleven-form pl-form" id="pl-form" data-form="Plan Library sign-up" novalidate hidden>
         <p class="lbl">Request the plans</p>
         <div class="f-row">
@@ -923,6 +923,18 @@
 <script src="assets/js/process.js?v=20261213" defer></script>
 <script src="assets/js/location.js?v=20261216d" defer></script>
 <script>
+/* Plan Library count: read the live library so the footnote stays current. */
+(function(){
+  var el=document.getElementById('pl-count'); if(!el||!window.fetch)return;
+  fetch('/plans/',{cache:'no-cache'}).then(function(r){return r.text();}).then(function(h){
+    var m=h.match(/<script type="application\/json" id="plans-data">([\s\S]*?)<\/script>/); if(!m)return;
+    var d=JSON.parse(m[1]), n=function(c){return d.plans.filter(function(p){return p.collection===c;}).length;};
+    var pl=function(k,one,many){return k+' '+(k===1?one:many);};
+    var parts=[['cottages','cottage','cottages'],['farmhouse','farmhouse estate','farmhouse estates'],['accessory','accessory building','accessory buildings']]
+      .filter(function(c){return n(c[0]);}).map(function(c){return pl(n(c[0]),c[1],c[2]);});
+    el.innerHTML='<span class="n">'+pl(d.plans.length,'plan','plans')+'</span> in the library and growing &middot; '+parts.join(' &middot; ')+' &middot; by the architects of The Collective';
+  }).catch(function(){});
+})();
 /* Plan Library teaser: a card or the button opens the sign-up form; once sent, go to /plans at that collection. */
 (function(){
   var KEY='eleven_cottage_plans', box=document.getElementById('plans'); if(!box)return;

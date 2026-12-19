@@ -141,6 +141,7 @@ def head(title, desc, canonical, up, og_img, extra=""):
         <li><a href="{up}index.html#land">The Land</a></li>
         <li><a href="{up}index.html#life">The Life</a></li>
         <li><a href="{up}index.html#architecture">Architecture</a></li>
+        <li><a href="{up}index.html#plans">Plans</a></li>
         <li><a href="{up}journal/index.html">Journal</a></li>
         <li><a class="btn btn-pine" href="{up}index.html#visit">Schedule a Tour</a></li>
       </ul>
