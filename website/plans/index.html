@@ -109,7 +109,7 @@
 .cc-back .btns{margin-top:22px}
 .cc-foot{background:var(--pine-deep);color:var(--sage);font-size:14px;text-align:center;padding:22px var(--gutter)}
 [hidden]{display:none!important}
-@media (max-width:860px){.c-intro,.cot,.cc-back .cols{grid-template-columns:1fr}.sum th:nth-child(5),.sum td:nth-child(5){display:none}.tabs a{padding:14px 16px 12px}}
+@media (max-width:860px){.cot .plan{order:-1}.c-intro,.cot,.cc-back .cols{grid-template-columns:1fr}.sum th:nth-child(5),.sum td:nth-child(5){display:none}.tabs a{padding:14px 16px 12px}}
 </style>
 </head>
 <body>
@@ -253,7 +253,15 @@
     else { tab=(h==='all'||COLS.some(function(c){return c.id===h;}))?h:'all'; cur=tab; $('view-detail').hidden=true; $('view-list').hidden=false; intro(tab); grid(); }
     [].forEach.call(tabs.querySelectorAll('a'),function(a){a.setAttribute('aria-current',a.dataset.c===tab?'true':'false');});
   }
-  window.addEventListener('hashchange',function(){route(); window.scrollTo({top:document.querySelector('.tabs').offsetTop,behavior:'smooth'});});
+  /* After a click: open a plan at its floor plan, a collection at its top, just under the sticky tabs. */
+  function jump(){
+    var bar=document.querySelector('.tabs').offsetHeight;
+    var el=location.hash.indexOf('#plan/')===0?document.querySelector('#view-detail .plan'):document.getElementById('library');
+    if(!el)return;
+    window.scrollTo({top:Math.max(0,el.getBoundingClientRect().top+window.pageYOffset-bar-(location.hash.indexOf('#plan/')===0?16:0)),behavior:'auto'});
+  }
+  window.addEventListener('hashchange',function(){route(); jump();});
+  if(location.hash.indexOf('#plan/')===0)setTimeout(jump,50);
   route();
 })();
 </script>
