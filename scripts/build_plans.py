@@ -66,7 +66,7 @@ foot = f'<span class="n">{pl(len(P), "plan", "plans")}</span> in the library and
 h, n = re.subn(r'(<p class="pl-count" id="pl-count">).*?(</p>)', lambda mm: mm.group(1) + foot + mm.group(2), h, count=1, flags=re.S)
 assert n == 1, "homepage #pl-count not found"
 cot = [p for p in P if p["collection"] == "cottages" and p.get("gross")]
-ca = sorted({p["architect"] for p in cot}, key=lambda a: list(ARCH_URL).index(a))
+ca = sorted({p["architect"] for p in P if p["collection"] == "cottages"}, key=lambda a: list(ARCH_URL).index(a))
 ca_txt = ", ".join(ca[:-1]) + (" and " if len(ca) > 1 else "") + ca[-1]
 word = NUM.get(cnt("cottages"), str(cnt("cottages")))
 h, n = re.subn(r'(<button type="button" class="pl-card" data-c="cottages">.*?<p>)[^<]*(</p>\s*</button>)',
