@@ -99,4 +99,4 @@ A family here does not visit the farm. They belong to it. The orchards are their
 
 The orchards were here first, and they will be here after. That is the thread this series keeps following.
 
-Next in the series: Palmetto Bluff, and what large acreage and an equestrian life look like on the Lowcountry coast.
+Next in the series: [Palmetto Bluff](/journal/palmetto-bluff-vs-congaree-penn/), and what large acreage and an equestrian life look like on the Lowcountry coast.
