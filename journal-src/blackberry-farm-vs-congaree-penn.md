@@ -14,10 +14,10 @@ about: Congaree & Penn; The Eleven at Congaree & Penn; Blackberry Farm; Farm-to-
 mentions: Place, Blackberry Farm, https://www.blackberryfarm.com/; Place, Great Smoky Mountains; Place, Cary State Forest; Organization, Congaree and Penn, https://www.congareeandpenn.com/
 geo: 30.4483, -81.7867
 place_name: Congaree & Penn
-hero: grapevine-pavilion-vineyard-dining-congaree-penn
-hero_w: 1600
-hero_h: 1067
-hero_alt: The Grapevine, an open timber dining pavilion with a metal roof set among rows of muscadine vines at Congaree & Penn, with guests gathered beneath it in late light
+hero: blackberry-farm-farmhouse-red-barn-walland-tennessee
+hero_w: 960
+hero_h: 634
+hero_alt: A white farmhouse and a large red barn on a freshly striped lawn at Blackberry Farm in Walland, Tennessee, with wooded hills rising behind them under a clear blue sky
 og_image: blackberry-farm-vs-congaree-penn-og.jpg
 excerpt: Blackberry Farm grew a farm to feed a great inn. Congaree & Penn is a working farm that opened its gate, and now makes room for eleven homesteads. The second in our series on kindred places.
 faq:
@@ -46,6 +46,8 @@ In 1976, Kreis and Sandy Beall bought a small house on a hillside in Walland, Te
 
 The farm is the reason people remember it. There is a large kitchen garden tended through three seasons, a flock of sheep whose milk becomes the farm's own cheese, a butcher, a beekeeper, and a larder where the summer is put up in jars. There is even a kennel raising Lagotto Romagnolo dogs, bred to hunt truffles. All of it flows into The Barn, where the menus follow the season and the hills around it.
 
+!fig blackberry-farm-dining-room-walland-tennessee|695|441|A wood-paneled dining room at Blackberry Farm with white tablecloths, yellow flowers, leather chairs and a brass chandelier beneath a pitched ceiling hung with oil portraits|An evening table at Blackberry Farm, where the farm's harvest becomes the menu. Photo: Blackberry Farm
+
 > Hospitality, done patiently, can be a way of keeping a farm.
 
 That is Blackberry Farm's gift to the rest of us. It proved that guests will travel a long way for food that tastes of one place, and that the people who grow it deserve a seat at the center of the story.
@@ -59,6 +61,8 @@ It is a beautiful arrangement, and it is shaped by the inn at its center. Dinner
 ## Where Congaree & Penn begins
 
 Congaree & Penn grew in the opposite direction. The farm came first, and the hospitality grew out of it.
+
+!fig grapevine-pavilion-vineyard-dining-congaree-penn|1600|1067|The Grapevine, an open timber dining pavilion with a metal roof set among rows of muscadine vines at Congaree & Penn, with guests gathered beneath it in late light|The Grapevine: sixteen seats among the vines at Congaree & Penn
 
 For decades this land worked as a tree farm and a specialty mayhaw orchard. Today its 330 acres also hold olive and fig orchards, citrus, rice and pasture, with Cary State Forest wrapping the northern and western edges. What grows here leaves as mayhaw jelly, olive oil and satsumas, and much of it ends up on a table a few hundred feet away.
 
