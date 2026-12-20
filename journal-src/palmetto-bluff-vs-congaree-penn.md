@@ -7,11 +7,11 @@ author: John A. Hillman
 author_role: Developer & Broker, The Eleven at Congaree & Penn
 date: 2026-12-20
 seo_title: Palmetto Bluff vs. Congaree & Penn: Acreage With Horses
-meta_description: Palmetto Bluff pairs estate acreage with a 173-acre equestrian farm. The Eleven offers ten-acre homesteads on a working farm near Jacksonville. Compare them.
-keywords: Palmetto Bluff, Palmetto Bluff equestrian, Longfield Farms, Longfield Stables, Palmetto Bluff vs Congaree and Penn, equestrian communities Southeast, horse property near Jacksonville, acreage with horses Florida, ten acre homesites Jacksonville, farm community Florida, The Eleven at Congaree & Penn, Agrarian Revival
+meta_description: Palmetto Bluff pairs estate acreage with a 173-acre equestrian farm. The Eleven offers ten-acre homesteads beside 7,500 acres of state forest trails.
+keywords: Cary State Forest horseback riding, trail riding near Jacksonville, Palmetto Bluff, Palmetto Bluff equestrian, Longfield Farms, Longfield Stables, Palmetto Bluff vs Congaree and Penn, equestrian communities Southeast, horse property near Jacksonville, acreage with horses Florida, ten acre homesites Jacksonville, farm community Florida, The Eleven at Congaree & Penn, Agrarian Revival
 tags: Palmetto Bluff; Equestrian; Acreage; The Eleven
 about: Congaree & Penn; The Eleven at Congaree & Penn; Palmetto Bluff; Longfield Stables; Equestrian living; Working farm
-mentions: Place, Palmetto Bluff, https://www.palmettobluff.com/; Place, Longfield Stables; Place, May River; Place, Cary State Forest; Organization, Court Atkins Group; Organization, Congaree and Penn, https://www.congareeandpenn.com/
+mentions: Place, Palmetto Bluff, https://www.palmettobluff.com/; Place, Longfield Stables; Place, May River; Place, Cary State Forest, https://www.fdacs.gov/Forest-Wildfire/Our-Forests/State-Forests/Cary-State-Forest; Organization, Court Atkins Group; Organization, Congaree and Penn, https://www.congareeandpenn.com/
 geo: 30.4483, -81.7867
 place_name: Congaree & Penn
 hero: palmetto-bluff-longfield-stables-barn
@@ -29,13 +29,13 @@ faq:
   - q: How is The Eleven different from Palmetto Bluff?
     a: Palmetto Bluff is a large private club community with many neighborhoods and a shared equestrian center. The Eleven is eleven ten-acre homesteads, called Claims, inside Congaree & Penn, a 330-acre working farm in North Jacksonville. Horses live on the owner's own pasture and in the owner's own barn.
   - q: Can I keep horses at The Eleven?
-    a: Yes. Horses and chickens are welcome at The Eleven, subject to each Claim's guidelines. Other livestock can be approved on request, though commercial cattle and hog operations are not allowed.
+    a: Yes. Horses and chickens are welcome at The Eleven, subject to each Claim's guidelines. Other livestock can be approved on request, though commercial cattle and hog operations are not allowed. Riders also have Cary State Forest next door, where horseback riding is allowed on the forest roads and fire lines and on two designated horse trails.
   - q: Is there equestrian acreage near Jacksonville, Florida?
-    a: The Eleven at Congaree & Penn offers ten-acre homesteads with room for pasture and barns on a working farm in North Jacksonville, about 23 minutes from downtown, with Cary State Forest along the farm's northern and western borders.
+    a: The Eleven at Congaree & Penn offers ten-acre homesteads with room for pasture and barns on a 330-acre working farm in North Jacksonville, about 23 minutes from downtown. The farm is bordered on the north and west by some 7,500 acres of Cary State Forest, with miles of forest roads and trails open to horseback riding.
   - q: How many Claims remain at The Eleven?
     a: Seven of the eleven ten-acre Claims remain.
 ---
-!answer Palmetto Bluff, on the South Carolina coast, set estate acreage beside a 173-acre equestrian farm inside a 20,000-acre preserve. Congaree & Penn, in North Jacksonville, is a 330-acre working farm where [The Eleven](/) offers eleven ten-acre homesteads. One gives you a great stable to ride from. The other gives you a pasture and a barn of your own.
+!answer Palmetto Bluff, on the South Carolina coast, set estate acreage beside a 173-acre equestrian farm inside a 20,000-acre preserve. Congaree & Penn, in North Jacksonville, is a 330-acre working farm where [The Eleven](/) offers eleven ten-acre homesteads. Next door are some 7,500 acres of Cary State Forest. One gives you a great stable to ride from. The other gives you a pasture and a barn of your own, with a state forest beyond the fence.
 
 This is the third essay in our series setting Congaree & Penn beside the places bringing people back to the land. [Serenbe](/journal/serenbe-vs-congaree-penn/) taught us about keeping land open, and [Blackberry Farm](/journal/blackberry-farm-vs-congaree-penn/) about hospitality grown from it. Palmetto Bluff is about room: room to ride, and room to roam.
 
@@ -63,13 +63,17 @@ That shape suits many families beautifully. It also means the horse life is some
 
 ## Where Congaree & Penn begins
 
-Congaree & Penn is smaller, and it is a farm first. For decades this land worked as a tree farm and a specialty mayhaw orchard. Today its 330 acres also hold olive and fig orchards, citrus, rice and pasture, with Cary State Forest wrapping the northern and western edges. The farm feeds The Roost and The Grapevine, and its gates are open to families and their dogs.
+Congaree & Penn is a farm first. For decades this land worked as a tree farm and a specialty mayhaw orchard. Today its 330 acres also hold olive and fig orchards, citrus, rice and pasture. The farm feeds The Roost and The Grapevine, and its gates are open to families and their dogs.
+
+But the farm's own fence line is not where the land ends. Cary State Forest wraps the northern and western edges of the farm, some 7,500 acres of pine flatwoods, sandhill, cypress and marsh, with the Thomas Creek Conservation Area beyond. Established in 1937 as Florida's second state forest, it is open to riders on its forest roads and fire lines, with two designated horse trails among them.
+
+!fig congaree-penn-farm-cary-state-forest-map|1440|1440|Map of the 330-acre Congaree & Penn farm outlined in gold, with Cary State Forest along its northern and western boundaries and the Thomas Creek Conservation Area to the north|Ten acres within 330, and some 7,500 acres of state forest beyond
 
 !fig vintage-pickup-truck-pasture-congaree-penn|1600|900|A vintage blue-and-white pickup truck parked in tall pasture grass beside young orchard trees at Congaree & Penn|Pasture and young orchard at Congaree & Penn
 
-There is no clubhouse stable here, and that is the point. At The Eleven, the farm life is not a service. It is the work and pleasure of the place, and each owner takes up a share of it.
+There is no clubhouse stable here, and that is the point. At The Eleven, the farm life is not a service. It is the work and pleasure of the place, and each owner takes up a share of it. Saddle up at your own barn, and the trails run on into the pines.
 
-!fig the-eleven-claims-detail-farm-map|1800|1839|Watercolor plan of The Eleven showing Claims 1 through 11 among pastures, ponds, a creek and tree canopy, with a single drive winding through the farm|The Eleven: eleven ten-acre Claims among pasture, ponds and old tree canopy
+!fig the-eleven-claims-map-soft|1800|1839|Watercolor plan of The Eleven showing Claims 1 through 11 among pastures, ponds, a creek and tree canopy, with a single drive winding through the farm|The Eleven: eleven ten-acre Claims among pasture, ponds and old tree canopy
 
 ## Two ways to live with land and horses
 
@@ -77,8 +81,8 @@ There is no clubhouse stable here, and that is the point. At The Eleven, the far
 |---|---|---|
 | Setting | 20,000 acres on the May River, near Bluffton, South Carolina | 330 acres in North Jacksonville, beside Cary State Forest |
 | The land's purpose | A preserve and private club community | A working farm, decades in operation |
-| Horse life | A shared 173-acre equestrian farm with arenas and trails | Your own pasture and your own barn |
-| Acreage | Longfield tracts of roughly 9 to 16 acres | Ten-acre Claims, with about 200 more acres to wander |
+| Horse life | A shared 173-acre equestrian farm with arenas and trails | Your own pasture and barn, with state forest trails next door |
+| Acreage | Longfield tracts of roughly 9 to 16 acres inside 20,000 | Ten-acre Claims inside 330, beside some 7,500 acres of Cary State Forest |
 | Scale | Many neighborhoods across the Bluff | Eleven homesteads, never more |
 | Daily rhythm | Club life, golf, water and riding | Orchards, seasons and the farm's own kitchens |
 
@@ -92,6 +96,6 @@ Each Claim at The Eleven is ten acres inside the working farm, with about 200 mo
 
 We call the barns and outbuildings Dependencies, and we name them for the work they do: the Byre for animals, the Carriage Barn, the Implement Shed. Every one follows the Agrarian Revival design language of honest materials, deep eaves and forms made for North Florida's heat and light. Many owners will start small, with a cottage and a barn, and prove up over time.
 
-> Palmetto Bluff gives a rider a great stable. The Eleven gives a family a pasture of its own.
+> Palmetto Bluff gives a rider a great stable. The Eleven gives a family a pasture of its own, and a state forest beyond the fence.
 
 Seven Claims remain. The orchards were here first, and they will be here after. That is the thread this series keeps following.
