@@ -175,10 +175,11 @@ def foot(up):
 """
 
 
-def pic(up, name, w, h, alt, sizes="100vw", eager=False):
+def pic(up, name, w, h, alt, sizes="100vw", eager=False, pos=""):
     load = 'fetchpriority="high"' if eager else 'loading="lazy" decoding="async"'
+    style = f' style="object-position:{E(pos)}"' if pos else ''
     return (f'<picture><source type="image/webp" srcset="{up}assets/img/{name}-{w}.webp">'
-            f'<img src="{up}assets/img/{name}-{w}.jpg" width="{w}" height="{h}" {load} alt="{E(alt)}"></picture>')
+            f'<img src="{up}assets/img/{name}-{w}.jpg" width="{w}" height="{h}" {load}{style} alt="{E(alt)}"></picture>')
 
 
 def card(a, up):
@@ -266,7 +267,7 @@ def article_page(a, all_articles):
       <p class="art-by">By {E(a['author'])}<span>{E(a.get('author_role', ''))}</span> · <time datetime="{a['date']}">{nice_date(a['date'])}</time></p>
     </div>
   </header>
-  <figure class="art-hero">{pic(up, a['hero'], a['hero_w'], a['hero_h'], a['hero_alt'], eager=True)}</figure>
+  <figure class="art-hero">{pic(up, a['hero'], a['hero_w'], a['hero_h'], a['hero_alt'], eager=True, pos=a.get('hero_pos', ''))}</figure>
   <div class="wrap art-narrow art-body">
 {md(a['body']).replace('{UP}', up)}
 {faq}

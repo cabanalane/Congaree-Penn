@@ -14,10 +14,11 @@ about: Congaree & Penn; The Eleven at Congaree & Penn; Palmetto Bluff; Longfield
 mentions: Place, Palmetto Bluff, https://www.palmettobluff.com/; Place, Longfield Stables; Place, May River; Place, Cary State Forest; Organization, Court Atkins Group; Organization, Congaree and Penn, https://www.congareeandpenn.com/
 geo: 30.4483, -81.7867
 place_name: Congaree & Penn
-hero: vintage-pickup-truck-pasture-congaree-penn
-hero_w: 1600
-hero_h: 900
-hero_alt: A vintage blue-and-white pickup truck parked in tall pasture grass beside young orchard trees at Congaree & Penn
+hero: palmetto-bluff-longfield-stables-barn
+hero_w: 452
+hero_h: 678
+hero_pos: 50% 72%
+hero_alt: A green board stable barn at Palmetto Bluff with a metal roof and tall wooden doors opened onto a center aisle of stalls, under a clear blue sky
 og_image: palmetto-bluff-vs-congaree-penn-og.jpg
 excerpt: Palmetto Bluff set estate acreage beside a great equestrian farm inside a 20,000-acre preserve. Congaree & Penn offers ten acres of your own inside a working farm. The third in our series on kindred places.
 faq:
@@ -42,7 +43,11 @@ This is the third essay in our series setting Congaree & Penn beside the places 
 
 Palmetto Bluff has always been a place for horses. A century ago, the Wilson family kept it as a winter home, a place to hunt, rest and ride. When planning began for today's community in 2000, its founders chose to treat the land as the main thing. The Palmetto Bluff Conservancy was formed in 2003 to steward its forests, creeks and history, and it still does that work across some 20,000 acres and 32 miles of river and marsh shoreline.
 
+!fig palmetto-bluff-may-river-marsh-aerial|1600|1202|Aerial view of Palmetto Bluff, with bright green salt marsh and winding tidal creeks in the foreground, a river bend lined with homes and forest, and pine woods stretching to the horizon|Marsh, river and forest: the Lowcountry landscape Palmetto Bluff was planned to protect. Photo: Palmetto Bluff
+
 The equestrian heart of the Bluff is Longfield Stables, set on a 173-acre farm inside the gates. There are stables, a dressage arena, a covered arena and more than ten miles of riding and carriage trails winding through woods and fields. Beside it lies Longfield Farms, where estate-sized tracts of roughly nine to sixteen acres line Camp Eight Road, with room for a house, a barn and a paddock.
+
+!fig palmetto-bluff-longfield-stables-aerial|447|447|Aerial view of Longfield Stables at Palmetto Bluff, with white-roofed barns, riding arenas and fenced paddocks set among green pastures beside a pond and forest|Longfield Stables: barns, arenas and paddocks on a 173-acre farm inside the gates. Photo: Palmetto Bluff
 
 > A great landscape is worth more than any single house within it.
 
@@ -52,11 +57,15 @@ That is Palmetto Bluff's lesson. It proved that people will choose a place for i
 
 Palmetto Bluff is a large and complete place. It is a private club community with several villages, golf, a shooting club, waterfront and an inn, and Longfield is one enclave among many. A rider there keeps a horse at a well-run stable, rides miles of groomed trail and comes home to a neighborhood. The stable, the arena and the trails are shared, and they are excellent.
 
+!fig palmetto-bluff-trail-ride-live-oaks|452|678|Three riders on horseback following a sandy trail beneath live oaks hung with Spanish moss at Palmetto Bluff, a board fence and pasture beyond|A trail ride under the live oaks at Palmetto Bluff. Photo: Palmetto Bluff
+
 That shape suits many families beautifully. It also means the horse life is something the community provides, alongside many other things, within a club and its rules.
 
 ## Where Congaree & Penn begins
 
 Congaree & Penn is smaller, and it is a farm first. For decades this land worked as a tree farm and a specialty mayhaw orchard. Today its 330 acres also hold olive and fig orchards, citrus, rice and pasture, with Cary State Forest wrapping the northern and western edges. The farm feeds The Roost and The Grapevine, and its gates are open to families and their dogs.
+
+!fig vintage-pickup-truck-pasture-congaree-penn|1600|900|A vintage blue-and-white pickup truck parked in tall pasture grass beside young orchard trees at Congaree & Penn|Pasture and young orchard at Congaree & Penn
 
 There is no clubhouse stable here, and that is the point. At The Eleven, the farm life is not a service. It is the work and pleasure of the place, and each owner takes up a share of it.
 
