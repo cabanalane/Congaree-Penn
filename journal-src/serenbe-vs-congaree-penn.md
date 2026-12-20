@@ -89,4 +89,4 @@ The number is the point. There will only ever be eleven. The farm does not grow 
 
 That is the distinction this series will keep returning to. The orchards were here first, and they will be here after.
 
-Next in the series: Blackberry Farm, and what the Smoky Mountains teach about hospitality grown from the land.
+Next in the series: [Blackberry Farm](/journal/blackberry-farm-vs-congaree-penn/), and what the Smoky Mountains teach about hospitality grown from the land.
