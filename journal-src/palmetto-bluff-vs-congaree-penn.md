@@ -29,7 +29,7 @@ faq:
   - q: How is The Eleven different from Palmetto Bluff?
     a: Palmetto Bluff is a large private club community with many neighborhoods and a shared equestrian center. The Eleven is eleven ten-acre homesteads, called Claims, inside Congaree & Penn, a 330-acre working farm in North Jacksonville. Horses live on the owner's own pasture and in the owner's own barn.
   - q: Can I keep horses at The Eleven?
-    a: Yes. Horses and chickens are welcome at The Eleven, subject to each Claim's guidelines. Other livestock can be approved on request, though commercial cattle and hog operations are not allowed. Riders also have Cary State Forest next door, where horseback riding is allowed on the forest roads and fire lines and on two designated horse trails.
+    a: Yes. Horses and chickens are welcome at The Eleven, subject to each Claim's guidelines. Other livestock can be approved on request, though commercial cattle and hog operations are not allowed. Riders also have Cary State Forest next door, reached by a trailhead from the farm with full access, where horseback riding is allowed on the forest roads and fire lines and on two designated horse trails.
   - q: Is there equestrian acreage near Jacksonville, Florida?
     a: The Eleven at Congaree & Penn offers ten-acre homesteads with room for pasture and barns on a 330-acre working farm in North Jacksonville, about 23 minutes from downtown. The farm is bordered on the north and west by some 7,500 acres of Cary State Forest, with miles of forest roads and trails open to horseback riding.
   - q: How many Claims remain at The Eleven?
@@ -71,7 +71,7 @@ But the farm's own fence line is not where the land ends. Cary State Forest wrap
 
 !fig vintage-pickup-truck-pasture-congaree-penn|1600|900|A vintage blue-and-white pickup truck parked in tall pasture grass beside young orchard trees at Congaree & Penn|Pasture and young orchard at Congaree & Penn
 
-There is no clubhouse stable here, and that is the point. At The Eleven, the farm life is not a service. It is the work and pleasure of the place, and each owner takes up a share of it. Saddle up at your own barn, and the trails run on into the pines.
+There is no clubhouse stable here, and that is the point. At The Eleven, the farm life is not a service. It is the work and pleasure of the place, and each owner takes up a share of it. Saddle up at your own barn and ride to the farm's trailhead, which opens straight into the state forest with full access.
 
 !fig the-eleven-claims-map-soft|1800|1839|Watercolor plan of The Eleven showing Claims 1 through 11 among pastures, ponds, a creek and tree canopy, with a single drive winding through the farm|The Eleven: eleven ten-acre Claims among pasture, ponds and old tree canopy
 
@@ -81,7 +81,7 @@ There is no clubhouse stable here, and that is the point. At The Eleven, the far
 |---|---|---|
 | Setting | 20,000 acres on the May River, near Bluffton, South Carolina | 330 acres in North Jacksonville, beside Cary State Forest |
 | The land's purpose | A preserve and private club community | A working farm, decades in operation |
-| Horse life | A shared 173-acre equestrian farm with arenas and trails | Your own pasture and barn, with state forest trails next door |
+| Horse life | A shared 173-acre equestrian farm with arenas and trails | Your own pasture and barn, with a trailhead into the state forest |
 | Acreage | Longfield tracts of roughly 9 to 16 acres inside 20,000 | Ten-acre Claims inside 330, beside some 7,500 acres of Cary State Forest |
 | Scale | Many neighborhoods across the Bluff | Eleven homesteads, never more |
 | Daily rhythm | Club life, golf, water and riding | Orchards, seasons and the farm's own kitchens |
