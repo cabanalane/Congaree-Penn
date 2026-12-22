@@ -99,3 +99,5 @@ We call the barns and outbuildings Dependencies, and we name them for the work t
 > Palmetto Bluff gives a rider a great stable. The Eleven gives a family a pasture of its own, and a state forest beyond the fence.
 
 Seven Claims remain. The orchards were here first, and they will be here after. That is the thread this series keeps following.
+
+Next in the series: [Kiawah River](/journal/kiawah-river-vs-congaree-penn/), and the difference between an agrihood and a working farm.
