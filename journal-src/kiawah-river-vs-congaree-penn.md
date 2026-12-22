@@ -14,10 +14,11 @@ about: Congaree & Penn; The Eleven at Congaree & Penn; Kiawah River; Agrihood; W
 mentions: Place, Kiawah River, https://www.kiawahriver.com/; Place, Johns Island; Place, Cary State Forest; Organization, The Beach Company; Organization, Congaree and Penn, https://www.congareeandpenn.com/
 geo: 30.4483, -81.7867
 place_name: Congaree & Penn
-hero: congaree-penn-working-farm-aerial-orchards-ponds
-hero_w: 1600
-hero_h: 900
-hero_alt: Aerial view of Congaree & Penn, with young orchards, ponds and planted fields running toward the tree line and forest along the farm's western edge
+hero: kiawah-river-dunlin-riverfront-aerial-sunset
+hero_w: 588
+hero_h: 516
+hero_pos: 50% 25%
+hero_alt: Aerial view at sunset of The Dunlin at Kiawah River, white riverfront buildings with swimming pools and lawns set along the marsh and tidal river, with maritime forest beyond
 og_image: kiawah-river-vs-congaree-penn-og.jpg
 excerpt: Kiawah River is one of the best-known agrihoods in the South: a waterfront neighborhood of about 1,000 homes with a working farm at its heart. Congaree & Penn is the farm itself, with room for eleven homesteads. The fourth in our series on kindred places.
 faq:
@@ -42,21 +43,29 @@ This is the fourth essay in our series setting Congaree & Penn beside the places
 
 Kiawah River is a beautiful piece of the Lowcountry. Its 2,000 acres sit across the river from Kiawah Island, about 20 miles from downtown Charleston, with some 20 miles of shoreline along marsh and tidal creek. The Beach Company, a Charleston firm founded in 1945, has planned it with real restraint: only about half the land will be built on, and the other thousand acres will stay open, protected over time by the Kiawah River Trust.
 
-The farm is there, and it is real. Johns Island has been farmed for centuries, and Kiawah River partners with local farmers to keep part of that tradition alive. The Kiawah River Farm keeps goats, cattle, chickens and bees and grows produce and flowers, and residents can join its Community Shared Agriculture program for a weekly share of the harvest. The homes follow the region's own building traditions, with deep porches turned to the river breeze.
+The farm is there, and it is real. Johns Island has been farmed for centuries, and Kiawah River partners with local farmers to keep part of that tradition alive. The Kiawah River Farm keeps goats, cattle, chickens and bees and grows produce and flowers, and residents can join its Community Shared Agriculture program for a weekly share of the harvest. Rosebank Farms, run by Johns Island native Sidi Limehouse, is part of that story too. The homes follow the region's own building traditions, with deep porches turned to the river breeze.
+
+!fig kiawah-river-farm-fields-aerial|637|404|Aerial view of planted rows and plowed fields at Kiawah River on Johns Island, beside a two-lane country road lined with oaks and pines|Rows in the field at Kiawah River on Johns Island. Photo: Kiawah River
 
 > A neighborhood that keeps a farm is better than one that paves it.
 
 That deserves credit. Kiawah River helped bring the word agrihood to the Charleston region, and it has shown many families what it feels like to live near the source of their food.
 
+!fig kiawah-river-rosebank-farms-sign|1100|1650|A large painted sign reading Rosebank Farms, Kiawah River, showing a vintage tractor in fields of flowers and lettuces beneath a deep roof overhang|Rosebank Farms at Kiawah River. Photo: Kiawah River
+
 ## What an agrihood is, and what it is not
 
 An agrihood is a neighborhood planned around a farm. The farm is shared by everyone, much as a golf course or a pool is shared in other communities, and it gives the place its character. At Kiawah River, that farm sits within a plan for roughly 1,000 homes and homesites, a hotel, a waterfront swim and fitness house, and trails and water access through its open land.
+
+!fig kiawah-river-master-plan-neighborhoods|588|468|Watercolor master plan of a Kiawah River neighborhood, with hundreds of homesites along curving streets bounded by marsh, river and forest, and farm rows at the upper right|Part of the Kiawah River master plan: neighborhoods along the river, with farm rows at the edge. Rendering
 
 That is a good way to live. But the farm is one feature among many, and the neighborhood is the main thing. For most households, the farm is something to enjoy rather than to work: a weekly share box, a visit to the goats, a walk past the rows.
 
 ## Where Congaree & Penn begins
 
 Congaree & Penn starts from the other end. For decades this land worked as a tree farm and a specialty mayhaw orchard. Today its 330 acres also hold olive and fig orchards, citrus, rice and pasture, with some 7,500 acres of Cary State Forest along its northern and western edges. The harvest leaves as mayhaw jelly, olive oil and satsumas, and much of it ends up at The Roost or The Grapevine, a few hundred feet from where it grew.
+
+!fig congaree-penn-working-farm-aerial-orchards-ponds|1600|900|Aerial view of Congaree & Penn, with young orchards, ponds and planted fields running toward the tree line and forest along the farm's western edge|Orchards, ponds and fields at Congaree & Penn
 
 !fig congaree-penn-farm-map-the-eleven|1200|856|Illustrated farm map of Congaree & Penn showing The Eleven on the western fields and The Hammock by the pond and creek, framed by Cary State Forest|The farm first: Congaree & Penn, with The Eleven on its western fields
 
