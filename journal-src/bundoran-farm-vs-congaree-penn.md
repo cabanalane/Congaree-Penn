@@ -14,10 +14,11 @@ about: Congaree & Penn; The Eleven at Congaree & Penn; Bundoran Farm; Preservati
 mentions: Place, Bundoran Farm, https://www.bundoranfarmcommunityassociation.com/; Place, Albemarle County, Virginia; Place, Blue Ridge Mountains; Place, Cary State Forest; Organization, Congaree and Penn, https://www.congareeandpenn.com/
 geo: 30.4483, -81.7867
 place_name: Congaree & Penn
-hero: the-eleven-film-poster-sunset-lake
-hero_w: 1280
-hero_h: 720
-hero_alt: Sunset over a still pond at The Eleven, with autumn oaks and Spanish moss reflected in the water and open fields beyond
+hero: bundoran-farm-fire-pit-red-cabins-blue-ridge-sunset
+hero_w: 1024
+hero_h: 717
+hero_pos: 50% 78%
+hero_alt: Friends and a dog gathered around a fire pit on a lawn at Bundoran Farm beside two small red board cabins, with fenced pastures, a distant farmhouse and the Blue Ridge Mountains under pink evening clouds
 og_image: bundoran-farm-vs-congaree-penn-og.jpg
 excerpt: Bundoran Farm, in the Virginia foothills, is one of the best preservation communities in the country: 2,300 acres, most of it under easement and still farmed. Congaree & Penn shares its belief and turns it a different way. The fifth in our series on kindred places.
 faq:
@@ -40,7 +41,11 @@ This is the fifth essay in our series setting Congaree & Penn beside the places 
 
 Bundoran Farm began as a cattle farm in the early 1800s, on rolling land in Albemarle County, Virginia, with the Blue Ridge on the horizon. When it was planned as a community, its founders made an unusual promise: the farm would stay a farm. Today about 2,000 of its 2,300 acres are protected in perpetuity by agricultural and forestry easements, and that land is still grazed, planted in vines and orchards, and carefully timbered.
 
+!fig bundoran-farm-sign-pasture-hay-bales|1280|853|A carved wooden Bundoran Farm sign with an apple tree emblem in front of a board fence, rolling hayfields dotted with round bales and a wooded ridge beyond|Hayfields and the wooded ridge at Bundoran Farm. Photo: Bundoran Farm
+
 The rest of the picture is just as thoughtful. Homes sit on designated homesites, ranging from a couple of acres to more than twenty, placed so the pastures stay open. There are some 15 miles of hiking and bridle trails through the hills and orchards, two private lakes, and a vineyard close by. The community association even keeps a Farm Management Committee, because looking after the land is part of the job of living there.
+
+!fig bundoran-farm-historic-brick-house|1024|717|A historic red brick house with green shutters and a white columned portico beneath tall trees on a lawn at Bundoran Farm, with the Blue Ridge in the distance|A historic house at Bundoran Farm, with the Blue Ridge beyond. Photo: Bundoran Farm
 
 > Keep the farm a farm, and let a few houses find their place in it.
 
@@ -49,6 +54,8 @@ That is Bundoran's lesson, and we take it to heart. It is what this whole series
 ## How you live at Bundoran Farm
 
 Bundoran is a preservation development of roughly a hundred homesites. Its working landscape is maintained through the community association, which gives owners the farm life without the chores of running it: the cattle are grazed, the orchards are tended and the trails are kept by the community as a whole.
+
+!fig bundoran-farm-rolling-pasture-red-barn|960|426|Wide view of rolling pastures at Bundoran Farm in early spring, with a red barn in the valley, fence lines and wooded hills under scattered clouds|Pasture and forest across Bundoran Farm's protected land. Photo: Bundoran Farm
 
 It is a quiet, private place by design, with only a few shared features. Most of the farm's life is lived by its residents and the farmers they work with, inside a private residential community.
 
@@ -80,6 +87,8 @@ Neither is the right answer for everyone. Bundoran Farm is for people who want t
 ## A farm within the farm
 
 Each Claim at The Eleven is ten acres inside the working farm, with about 200 more acres of orchards, pasture and trails to wander and a trailhead into Cary State Forest. Horses and chickens are welcome, subject to each Claim's guidelines. Barns and outbuildings, which we call Dependencies, are named for the work they do. Every home follows the Agrarian Revival beliefs of terroir, purposeful simplicity and honest architecture. Many owners will start small, with a cottage and a barn, and prove up over time.
+
+!fig the-eleven-film-poster-sunset-lake|1280|720|Sunset over a still pond at The Eleven, with autumn oaks and Spanish moss reflected in the water and open fields beyond|Evening on one of The Eleven's ponds
 
 > Bundoran keeps a farm for its neighbors. Congaree & Penn keeps a farm for everyone, and makes room for eleven neighbors.
 
