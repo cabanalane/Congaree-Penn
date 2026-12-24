@@ -95,3 +95,5 @@ Each Claim at The Eleven is ten acres inside the working farm, with about 200 mo
 > An agrihood puts a farm in the neighborhood. The Eleven puts a few neighbors on the farm.
 
 Seven Claims remain. The orchards were here first, and they will be here after. That is the thread this series keeps following.
+
+Next in the series: [Bundoran Farm](/journal/bundoran-farm-vs-congaree-penn/), a preservation community in the Virginia foothills and our closest kin.
