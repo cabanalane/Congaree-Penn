@@ -70,7 +70,10 @@ def md(body):
         if block.startswith("- "):
             items.append(block[2:]); continue
         flush()
-        if block.startswith("### "):
+        if block.startswith("!pair "):  # two figures side by side: !pair name|w|h|alt|caption || name|w|h|alt|caption
+            figs = "".join(md("!fig " + f.strip()).replace('class="art-fig"', 'class="art-fig" style="margin:0"') for f in block[6:].split(" || "))
+            out.append(f'<div class="art-pair" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px 24px;margin:40px 0 44px">{figs}</div>')
+        elif block.startswith("### "):
             out.append(f"<h3>{E(block[4:])}</h3>")
         elif block.startswith("## "):
             out.append(f"<h2>{E(block[3:])}</h2>")
@@ -215,7 +218,7 @@ def article_page(a, all_articles):
     if a["faq"]:
         ld["@graph"].append({"@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in a["faq"]]})
-    figs = re.findall(r"^!fig ([^|]+)\|(\d+)\|(\d+)\|([^|]+)\|", a["body"], re.M)
+    figs = re.findall(r"(?:^!fig |^!pair | \|\| )([^|]+)\|(\d+)\|(\d+)\|([^|]+)\|", a["body"], re.M)
     post = ld["@graph"][0]
     if figs:
         post["image"] = [og] + [{"@type": "ImageObject", "url": f"{SITE}/assets/img/{n.strip()}-{w}.jpg", "width": int(w), "height": int(h), "caption": al.strip()} for n, w, h, al in figs]
@@ -229,7 +232,7 @@ def article_page(a, all_articles):
     if a.get("about"):
         post["about"] = [{"@type": "Thing", "name": x.strip()} for x in a["about"].split(";")]
     extra = (f'<meta name="keywords" content="{E(a["keywords"])}">\n' if a.get("keywords") else "")
-    words = len(re.sub(r"!fig[^\n]*|[|#>*-]", " ", a["body"]).split())
+    words = len(re.sub(r"!(?:fig|pair) [^\n]*|[|#>*-]", " ", a["body"]).split())
     post["wordCount"] = words
     post["inLanguage"] = "en-US"
     post["isPartOf"] = {"@type": "Blog", "name": "The Eleven Journal", "url": SITE + "/journal/"}
