@@ -35,6 +35,8 @@ This farm was here long before our plan for it. There were pastures and orchards
 
 So Pearce and Evan walked it with us, carefully, and asked questions. We went down the trails through the pines and out across the open pasture. We stopped to look at a stand of trees, or to frame a view across the water. Around a big table, with a marker and an aerial of the farm, there were more questions.
 
+!fig evan-goodwin-pearce-scott-architects|1280|855|Evan Goodwin of Pearce Scott Architects, in a Congaree & Penn cap and plaid shirt, standing in a sunny pasture on the farm|Evan Goodwin, Pearce Scott Architects
+
 I have come to believe you can judge a land planner by the questions. A good one wants to know the place before proposing to change it.
 
 !fig planning-team-reading-pasture-congaree-penn|1280|1034|The planning team in a sunny pasture at Congaree & Penn, one photographing the view while another gestures across the field with a plan in hand|Reading the pasture, one view at a time
