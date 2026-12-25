@@ -79,7 +79,7 @@ Their houses had simple forms and deep porches. Floors were raised to let the ai
 
 That is the root of what we call [Agrarian Revival](/journal/why-every-beautiful-detail-works/), and it gives everyone who builds here a common language. A home at The Eleven should feel born from the land, and let the landscape have the last word.
 
-You can [read the design guidelines](/guidelines/the-eleven-architectural-design-guidelines.pdf) yourself, with a study of the homesites drawn Claim by Claim (PDF, 6 MB, working draft).
+You can [read the design guidelines](/guidelines/the-eleven-architectural-design-guidelines.pdf) yourself, with a study of the homesites drawn Claim by Claim (PDF, 6 MB).
 
 ## The discipline of leaving things out
 
