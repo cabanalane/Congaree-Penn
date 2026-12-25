@@ -634,3 +634,14 @@ section[id],header[id]{scroll-margin-top:16px}
 .map-story:hover .ms-more{color:var(--pine)}
 @media (max-width:1000px){.atlas-left{display:contents}.atlas-left .atlas-map{flex:999 1 560px}.map-story{order:3;flex:1 1 100%;margin-top:14px}}
 @media (max-width:600px){.map-story{grid-template-columns:1fr;gap:20px}}
+
+/* Architecture: design guidelines (Pearce Scott Architects) */
+.guide{margin-top:80px;padding-top:56px;border-top:1px solid var(--rule);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,5vw,64px);align-items:center}
+.guide-img{display:block;box-shadow:0 2px 4px rgba(35,48,37,.08),0 16px 36px rgba(35,48,37,.14)}
+.guide-img img{display:block;width:100%;height:auto}
+.guide-copy h3{font-size:clamp(32px,3.2vw,44px);line-height:1.1;margin:14px 0 0}
+.guide-copy p:not(.lbl){margin:18px 0 0;font-size:19px;line-height:1.6}
+.guide-links{display:flex;flex-wrap:wrap;align-items:center;gap:16px 26px}
+.guide-story{color:var(--bronze);text-decoration:underline;text-underline-offset:4px;font-size:18px}
+.guide-copy p.guide-note{font-size:16px;color:var(--muted)}
+@media (max-width:900px){.guide{grid-template-columns:1fr;margin-top:56px;padding-top:44px}}
