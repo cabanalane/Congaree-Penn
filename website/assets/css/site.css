@@ -621,3 +621,16 @@ section[id],header[id]{scroll-margin-top:16px}
 .press-logo{display:block;width:min(320px,72vw)}
 .press-logo img{width:100%;height:auto;display:block}
 .press .h2{font-size:clamp(28px,3vw,40px);max-width:22ch;margin:0}
+
+/* Register: how the map was made (Journal story under the claim map) */
+.atlas-left{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:32px}
+.atlas-left .atlas-map{flex:none}
+.map-story{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:36px;align-items:center;color:var(--ink);text-decoration:none}
+.map-story img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
+.ms-copy{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.ms-h{font-family:var(--display);font-size:clamp(30px,3vw,40px);line-height:1.12;color:var(--pine)}
+.ms-p{font-size:18px;line-height:1.6}
+.ms-more{color:var(--bronze);text-decoration:underline;text-underline-offset:4px;font-size:18px}
+.map-story:hover .ms-more{color:var(--pine)}
+@media (max-width:1000px){.atlas-left{display:contents}.atlas-left .atlas-map{flex:999 1 560px}.map-story{order:3;flex:1 1 100%;margin-top:14px}}
+@media (max-width:600px){.map-story{grid-template-columns:1fr;gap:20px}}
