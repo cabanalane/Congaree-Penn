@@ -8,10 +8,10 @@ author_role: Developer & Broker, The Eleven at Congaree & Penn
 date: 2026-12-25
 seo_title: Pearce Scott Architects and the Plan for The Eleven
 meta_description: Pearce Scott Architects walked Congaree & Penn with us from the start. How their master plan, guidelines and love of simplicity shaped The Eleven.
-keywords: Pearce Scott Architects, The Eleven at Congaree & Penn, master plan, land planning, architectural design guidelines, Agrarian Revival, purposeful simplicity, Florida homestead architecture, farm community Jacksonville
+keywords: Pearce Scott Architects, Evan Goodwin, The Eleven at Congaree & Penn, master plan, land planning, architectural design guidelines, Agrarian Revival, purposeful simplicity, Florida homestead architecture, farm community Jacksonville
 tags: Pearce Scott Architects; Master plan; Purposeful simplicity; The Eleven
 about: The Eleven at Congaree & Penn; Pearce Scott Architects; Land planning; Agrarian Revival; Purposeful simplicity
-mentions: Organization, Pearce Scott Architects, https://pscottarch.com/; Place, Cary State Forest; Organization, Congaree and Penn, https://www.congareeandpenn.com/
+mentions: Organization, Pearce Scott Architects, https://pscottarch.com/; Person, Pearce Scott; Person, Evan Goodwin; Place, Cary State Forest; Organization, Congaree and Penn, https://www.congareeandpenn.com/
 geo: 30.4483, -81.7867
 place_name: Congaree & Penn
 hero: pearce-scott-architects-walking-pines-congaree-penn
@@ -23,17 +23,17 @@ og_image: pearce-scott-architects-the-eleven-og.jpg
 excerpt: How Pearce Scott Architects listened to a working farm, and drew The Eleven around what was already there.
 faq:
   - q: Who planned The Eleven at Congaree & Penn?
-    a: Pearce Scott Architects, based in Bluffton, South Carolina, created the master plan and the architectural design guidelines for The Eleven, working alongside the Congaree & Penn team from the beginning.
+    a: Pearce Scott Architects, based in Bluffton, South Carolina, created the master plan and the architectural design guidelines for The Eleven, with Pearce Scott and Evan Goodwin working alongside the Congaree & Penn team from the beginning.
   - q: What style are the homes at The Eleven?
     a: Agrarian Revival, a fresh reading of the traditional Florida homestead: simple forms, wide porches, raised floors, natural ventilation and honest materials such as wood, brick and metal.
 ---
-The Eleven at Congaree & Penn was planned by [Pearce Scott Architects](https://pscottarch.com/) of Bluffton, South Carolina. They walked the farm with our team from the very beginning, drew the master plan for its eleven ten-acre homesteads, and shaped the architectural guidelines for the homes that will stand on them. They also helped us hold on to the idea beneath all of it: purposeful simplicity.
+The Eleven at Congaree & Penn was planned by [Pearce Scott Architects](https://pscottarch.com/) of Bluffton, South Carolina. Pearce Scott and Evan Goodwin walked the farm with our team from the very beginning. They drew the master plan for its eleven ten-acre homesteads and shaped the architectural guidelines for the homes that will stand on them, with Evan in a key role. They also helped us hold on to the idea beneath all of it: purposeful simplicity.
 
 ## They started on foot
 
 This farm was here long before our plan for it. There were pastures and orchards, old live oaks hung with moss, and the Little Trout River winding through the middle. Land like that has already made most of the important decisions. The work is in noticing them.
 
-So the Pearce Scott team walked it with us, carefully, and asked questions. We went down the trails through the pines and out across the open pasture. We stopped to look at a stand of trees, or to frame a view across the water. Around a big table, with a marker and an aerial of the farm, there were more questions.
+So Pearce and Evan walked it with us, carefully, and asked questions. We went down the trails through the pines and out across the open pasture. We stopped to look at a stand of trees, or to frame a view across the water. Around a big table, with a marker and an aerial of the farm, there were more questions.
 
 I have come to believe you can judge a land planner by the questions. A good one wants to know the place before proposing to change it.
 
@@ -79,7 +79,7 @@ That is the root of what we call [Agrarian Revival](/journal/why-every-beautiful
 
 ## The discipline of leaving things out
 
-The contribution I value most is harder to point to on a drawing. Pearce Scott understood that simplicity takes work.
+The contribution I value most is harder to point to on a drawing. Pearce and Evan understood that simplicity takes work.
 
 Purposeful simplicity is a choice about what matters. In a plan, it means eleven homesteads where there could have been many more. In a house, it means a clear roofline, an honest material and a porch deep enough to live on. In a day, it means having the time to sit on that porch.
 
