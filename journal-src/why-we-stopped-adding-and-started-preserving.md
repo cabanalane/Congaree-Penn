@@ -14,7 +14,7 @@ hero_alt: Neighbors gathered around a wood-fired oyster pit beside the pond at g
 excerpt: A different kind of ownership, rooted in land, rhythm and stewardship rather than display. The manifesto.
 faq:
   - q: What is The Eleven at Congaree & Penn?
-    a: Eleven ten-acre homesteads, called Claims, set inside a working Florida farm in Jacksonville with two decades of history. Only eleven families will ever steward a piece of the farm.
+    a: Eleven ten-acre homesteads, called Claims, set inside a working Florida farm in Jacksonville, founded in 2014. Only eleven families will ever steward a piece of the farm.
   - q: Can owners farm their own ten acres?
     a: Yes. Each owner decides what to do with their acres, from an orchard or vegetable rows to bees, animals or a pond, with the farm's experience and shared infrastructure around them. Surplus can move through the farm's table and store.
   - q: How are the homes at The Eleven designed?
@@ -30,7 +30,7 @@ The Eleven is our correction.
 
 > Luxury is no longer defined by what is added, but by what has been preserved.
 
-Eleven ten-acre homesteads, set inside a working Florida farm with two decades of history beneath it. Not a club. Not a resort. Not a village. Eleven families who will steward this land, tend it, and belong to it in a way that a membership card has never been able to offer.
+Eleven ten-acre homesteads, set inside a working Florida farm founded in 2014. Not a club. Not a resort. Not a village. Eleven families who will steward this land, tend it, and belong to it in a way that a membership card has never been able to offer.
 
 ## The Scoreboard Has Changed
 
@@ -50,13 +50,13 @@ Agrarian living has a reputation problem. It gets romanticized into something pa
 
 That is not what we are building.
 
-The Congaree & Penn farm has been working land for twenty years. There are real seasons here, real harvests, real decisions made about soil and water and what gets planted and what gets pulled. The farm has a table that feeds people, a kitchen that knows where everything came from, and a name that carries the weight of that history. When you steward one of these eleven homesteads, you are not buying into a fantasy. You are buying into an economy.
+Congaree & Penn has been farming here since 2014. There are real seasons here, real harvests, real decisions made about soil and water and what gets planted and what gets pulled. The farm has a table that feeds people, a kitchen that knows where everything came from, and a name that carries the weight of that history. When you steward one of these eleven homesteads, you are not buying into a fantasy. You are buying into an economy.
 
 ### A Farm Within the Farm
 
 Each homestead sits on ten acres of land adjacent to the mother farm. What you do with those acres is yours to decide: an orchard, rows of vegetables, bees, animals, a pond. But you are not doing it alone, and you are not starting from scratch.
 
-Twenty years of know-how surrounds you. Shared infrastructure. A community of people who chose the same thing you chose. And a living agrarian system that your homestead can plug into directly. Surplus from your land can move through the farm's table and store. Your harvest isn't a hobby project; it is part of a real food system with a real name attached to it.
+A working farm's know-how surrounds you. Shared infrastructure. A community of people who chose the same thing you chose. And a living agrarian system that your homestead can plug into directly. Surplus from your land can move through the farm's table and store. Your harvest isn't a hobby project; it is part of a real food system with a real name attached to it.
 
 This is the distinction that matters most. The romance of starting your own farm, without the isolation or the risk that makes most people stop before they start.
 
@@ -94,7 +94,7 @@ Only eleven families will ever steward a piece of this farm. Not because we coul
 
 The scarcity here is not manufactured. It is the natural result of doing this honestly.
 
-What The Eleven offers is not a lifestyle product. It is a place. A specific, enduring, working piece of North Florida land with two decades of care behind it and a community of eleven families ahead of it. The farm-to-table dining, the lodging, the events, the daily rhythm of a real working farm: all of it is already in place, already alive, already earning the trust of the people who gather here.
+What The Eleven offers is not a lifestyle product. It is a place. A specific, enduring, working piece of North Florida land with years of care behind it and a community of eleven families ahead of it. The farm-to-table dining, the lodging, the events, the daily rhythm of a real working farm: all of it is already in place, already alive, already earning the trust of the people who gather here.
 
 You are not buying into something that is being built. You are joining something that already knows what it is.
 

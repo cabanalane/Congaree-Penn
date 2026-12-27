@@ -25,13 +25,13 @@ faq:
   - q: What is Bundoran Farm?
     a: Bundoran Farm is a 2,300-acre preservation community in Albemarle County, Virginia, in the foothills of the Blue Ridge about 20 minutes south of Charlottesville. About 2,000 of its acres are protected in perpetuity by agricultural and forestry easements that support livestock grazing, vineyards and selected timbering, and homes sit on designated homesites.
   - q: What is a preservation development?
-    a: A preservation development, sometimes called a conservation community, places homes on a small share of a large property and protects the rest as farmland, forest or open space, usually through permanent easements. Bundoran Farm in Virginia and The Eleven at Congaree & Penn in Florida both follow this idea.
+    a: A preservation development, sometimes called a conservation community, places homes on a small share of a large property and protects the rest as farmland, forest or open space, often through permanent easements, as at Bundoran Farm in Virginia. The Eleven at Congaree & Penn in Florida does it another way. Each Claim is sold with covenants that keep 70 percent of it for agrarian use only.
   - q: How is Congaree & Penn different from Bundoran Farm?
     a: Bundoran Farm is a preservation community of about a hundred homesites whose farmland is cared for through its community association. Congaree & Penn is a 330-acre working farm run by its founders and open to the public, with orchards, The Roost and The Grapevine, and only eleven ten-acre homesteads, called Claims, through The Eleven.
   - q: Are there 10-acre homestead lots for sale near Jacksonville, Florida?
     a: Yes. The Eleven at Congaree & Penn offers ten-acre homesteads, called Claims, inside a 330-acre working farm in North Jacksonville, about 23 minutes from downtown, with Cary State Forest along the farm's northern and western borders. Seven of the eleven Claims remain.
   - q: Is there a community like Bundoran Farm in Florida?
-    a: The Eleven at Congaree & Penn shares Bundoran Farm's idea of living on protected, working farmland, at a smaller scale: eleven homesteads on a 330-acre farm in North Jacksonville, with a trailhead into some 7,500 acres of Cary State Forest.
+    a: The Eleven at Congaree & Penn shares Bundoran Farm's idea of living on working farmland that is kept for farming, at a smaller scale: eleven homesteads on a 330-acre farm in North Jacksonville, with a trailhead into some 7,500 acres of Cary State Forest.
 ---
 !answer Bundoran Farm, in the Blue Ridge foothills south of Charlottesville, is a 2,300-acre preservation community where about 2,000 acres are protected forever as working farmland and forest. Congaree & Penn, in North Jacksonville, is a 330-acre working farm where [The Eleven](/) offers eleven ten-acre homesteads. Both keep the land working and let a few families live on it. They differ in who works the farm, how many neighbors you have, and who else is invited through the gate.
 
@@ -74,7 +74,7 @@ So the farm at Congaree & Penn is not only a landscape to protect. It is a livin
 | | Bundoran Farm | Congaree & Penn |
 |---|---|---|
 | Setting | 2,300 acres in the Blue Ridge foothills of Virginia | 330 acres in North Jacksonville, beside some 7,500 acres of state forest |
-| How the land is kept | About 2,000 acres under permanent farm and forest easements | A working farm, decades in operation, run by its founders |
+| How the land is kept | About 2,000 acres under permanent farm and forest easements | Covenants in the declaration: 30 percent of each Claim for the home and outbuildings, 70 percent for agrarian use only |
 | Who tends the farm | The community association and its farm partners | The farm's own team, with owners free to farm their Claims |
 | Homes | Roughly a hundred homesites | Eleven homesteads, never more |
 | Homesite size | From about two acres to more than twenty | Ten acres each, with about 200 more acres to wander |
@@ -86,7 +86,7 @@ Neither is the right answer for everyone. Bundoran Farm is for people who want t
 
 ## A farm within the farm
 
-Each Claim at The Eleven is ten acres inside the working farm, with about 200 more acres of orchards, pasture and trails to wander and a trailhead into Cary State Forest. Horses and chickens are welcome, subject to each Claim's guidelines. Barns and outbuildings, which we call Dependencies, are named for the work they do. Every home follows the Agrarian Revival beliefs of terroir, purposeful simplicity and honest architecture. Many owners will start small, with a cottage and a barn, and prove up over time.
+Each Claim at The Eleven is ten acres inside the working farm, with about 200 more acres of orchards, pasture and trails to wander and a trailhead into Cary State Forest. The farm sells each Claim with covenants that are part of the declaration. Thirty percent of the land can hold the home and its outbuildings, and the other 70 percent is kept for agrarian use only. Horses and chickens are welcome, subject to each Claim's guidelines. Barns and outbuildings, which we call Dependencies, are named for the work they do. Every home follows the Agrarian Revival beliefs of terroir, purposeful simplicity and honest architecture. Many owners will start small, with a cottage and a barn, and prove up over time.
 
 !fig the-eleven-film-poster-sunset-lake|1280|720|Sunset over a still pond at The Eleven, with autumn oaks and Spanish moss reflected in the water and open fields beyond|Evening on one of The Eleven's ponds
 
