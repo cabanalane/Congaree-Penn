@@ -206,7 +206,7 @@ def article_page(a, all_articles):
     og = f"{SITE}/assets/img/{a['og_image']}" if a.get("og_image") else f"{SITE}/assets/img/{a['hero']}-{a['hero_w']}.jpg"
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "BlogPosting", "headline": a["title"], "description": a["meta_description"],
-         "image": og, "datePublished": a["date"], "dateModified": a.get("modified", a["date"]),
+         "image": og, "datePublished": a["date"] + "T09:00:00-05:00", "dateModified": a.get("modified", a["date"]) + "T09:00:00-05:00",
          "author": {"@type": "Person", "name": a["author"], "jobTitle": a.get("author_role", "")},
          "publisher": {"@type": "Organization", "name": "Congaree and Penn", "url": "https://www.congareeandpenn.com/"},
          "mainEntityOfPage": canonical, "articleSection": cname, "url": url},
